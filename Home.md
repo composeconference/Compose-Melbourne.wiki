@@ -16,7 +16,7 @@ Also, please create a link to all pages from here on the home-page.
     - [Speakers](https://trello.com/b/gufdNz6w/speakers)
 * [GitHub](https://github.com/composeconference/Compose-Melbourne)
     - [Documentation](https://github.com/composeconference/Compose-Melbourne/wiki)
-    - [Website](https://github.com/composeconference/Compose-Melbourne) TODO
+    - [Website](https://github.com/composeconference/Compose-Melbourne)
 
 
 ## Links to other pages
