@@ -22,6 +22,7 @@ Also, please create a link to all pages from here on the home-page.
 ## Links to other pages
 
 * [Call for Proposals (CFP)](Call for Proposals (CFP))
+* [Timeline](Timeline)
 
 
 
