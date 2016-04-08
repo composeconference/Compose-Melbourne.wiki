@@ -5,6 +5,4 @@
 
 # Call for Proposals (CFP) - Draft
 
-
-
-TODO
+http://article.gmane.org/gmane.comp.lang.haskell.cafe/116470/match=3rd+cfp+farm+2015
