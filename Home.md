@@ -7,8 +7,6 @@ A collection of various collaborative documents related to Compose Melbourne.
 
 If possible, please keep the number of pages to a minimum to avoid dilution and confusion.
 
-Also, please create a link to all pages from here on the home-page.
-
 ## External Links
 
 * [Trello](https://trello.com/composedownunder)
@@ -21,12 +19,5 @@ Also, please create a link to all pages from here on the home-page.
 
 ## Links to other pages
 
-* [Call for Proposals (CFP)](Call for Proposals (CFP))
-* [Timeline](Timeline)
-
-
-
-
-
-----
+You can find the links to other wiki-pages in the side-bar on the right-hand side.
 
