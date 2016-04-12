@@ -3,3 +3,4 @@ other conferences, university holidays, etc.
 
 * August 31, 2016 - Hadoop Summit - http://hadoopsummit.org/melbourne/tracks/
 * September X, 2016 - **Compose Melbourne**
+* <http://lanyrd.com/>
