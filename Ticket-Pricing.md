@@ -5,7 +5,12 @@ This page is dedicated to ideas regarding ticketing and related pricing structur
 
 ## Other conferences
 
-Breakdown of ticket-pricing from other conferences for contrast.
+Breakdown of ticket-pricing from other conferences for contrast:
+
+* Compose Conference: 127, 95, 64 USD
+* LambdaConf:
+* ICFP:
+* LambdaJam:
 
 ## Corporate Tickets - ???
 
