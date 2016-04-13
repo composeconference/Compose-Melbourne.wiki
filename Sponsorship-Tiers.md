@@ -15,6 +15,7 @@ Wildcard-Sponsors to purchase a capability:
 * Catering
 * AV Recording and Editing
 * Venue
+* Diversity Tier (pays for Childcare, free tickets for peeps, etc). 15k?
 
 # All Benefits
 
