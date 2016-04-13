@@ -8,7 +8,7 @@ This page is dedicated to ideas regarding ticketing and related pricing structur
 Breakdown of ticket-pricing from other conferences for contrast:
 
 * Compose Conference: 127, 95, 64 USD
-* LambdaConf:
+* LambdaConf: (495+24), (595+27), (2500+84), (2100+73), (525+25), (625+28), (750+32), (Free+Donation) USD
 * ICFP:
 * LambdaJam: 395, 295, 100 AUD
 
