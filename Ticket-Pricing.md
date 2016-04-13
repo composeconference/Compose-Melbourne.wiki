@@ -16,6 +16,6 @@ but add some convenience, or something?
 
 How does this rank compared to other conferences?
 
-## Concessions Tickets - $100
+## Concessions Tickets - $50
 
 Seems like a reasonable amount...
