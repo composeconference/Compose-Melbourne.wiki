@@ -17,7 +17,7 @@ Breakdown of ticket-pricing from other conferences for contrast:
 This would be some kind of corporate ticket package. Might be more expensive than regular tickets,
 but add some convenience, or something?
 
-## Full Price Tickets - $200
+## Full Price Tickets - $150
 
 How does this rank compared to other conferences?
 
