@@ -28,3 +28,8 @@ In the middle of Full-Price and Concession.
 ## Concessions Tickets - $50
 
 Seems like a reasonable amount...
+
+## Sponsored Tickets
+
+If we manage to organise a diversity sponsorship program, then there will be a pool
+of sponsored tickets available upon review.
