@@ -10,7 +10,7 @@ Here are the initial ideas for sponsorship tiers, sponsorship benefits, and rela
 * $2,000 - Tier 3 Sponsor
 * $1,000 - Tier 4 Sponsor
 
-Wildcard-Sponsors to purchase a capability:
+Wildcard-Sponsors to purchase (or provide) a capability:
 
 * Catering
 * AV Recording and Editing
