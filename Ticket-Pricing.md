@@ -21,6 +21,10 @@ but add some convenience, or something?
 
 How does this rank compared to other conferences?
 
+## Early Bird Tickets - TODO
+
+To be decided after we have anchored Concession and Full-Price Tickets
+
 ## Concessions Tickets - $50
 
 Seems like a reasonable amount...
