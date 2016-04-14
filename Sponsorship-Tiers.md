@@ -43,8 +43,9 @@ Wildcard-Sponsors to purchase (or provide) a capability:
 
 * Diversity Tier (pays for Childcare, free tickets for peeps, etc). $15k
 
-# All Benefits
+# Benefits Information
 
+* On-Site Banner Promotion (Must provide own banner)
 * On-Slide Promotion
 * On-Lanyard Promotion
 * On-Website Promotion
