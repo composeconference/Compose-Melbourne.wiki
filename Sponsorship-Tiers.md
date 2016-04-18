@@ -7,7 +7,7 @@ Here are the initial ideas for sponsorship tiers, sponsorship benefits, and rela
 * $20,000 - Super Sponsor
   - 6 Tickets
   - Banners at the front of the stage and in communal areas
-  - Opportunity for recruiting promotion at some point during the event
+  - Opportunity for recruiting promotion (< 5 minutes) slot
   - Provide stickers/swag for attendee bags
   - Branding at the start of recorded videos
   - Logo on slide at start of sessions, central position on website, and conference materials
