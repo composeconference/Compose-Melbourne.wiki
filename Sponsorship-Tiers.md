@@ -4,12 +4,12 @@ Here are the initial ideas for sponsorship tiers, sponsorship benefits, and rela
 
 # Tiers
 
-* $20,000 - Super Sponsor (maximum of 3 super sponsors)
+* $20,000 - Super Sponsor
   - 6 Tickets
   - Banners at the front of the stage and in communal areas
   - Opportunity for recruiting promotion at some point during the event
   - Provide stickers/swag for attendee bags
-  - (?? Branding on the video ??)
+  - Branding at the start of recorded videos
   - Logo on slide at start of sessions, central position on website, and conference materials
 
 * $10,000 - Tier 1 Sponsor
