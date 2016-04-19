@@ -15,6 +15,8 @@ If possible, please keep the number of pages to a minimum to avoid dilution and 
 * [GitHub](https://github.com/composeconference/Compose-Melbourne)
     - [Documentation](https://github.com/composeconference/Compose-Melbourne/wiki)
     - [Website](https://github.com/composeconference/Compose-Melbourne)
+* Mailing Lists
+    - [Advisory Board Google Group](https://groups.google.com/forum/#!forum/composemel-ab)
 
 
 ## Links to other pages
