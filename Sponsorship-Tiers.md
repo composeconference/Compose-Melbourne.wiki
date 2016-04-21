@@ -50,7 +50,8 @@ Wildcard-Sponsors to purchase (or provide) a capability:
 * On-Lanyard Promotion
 * On-Website Promotion
 * Tickets
-* Dinner?
+* Committee Dinner?
+* Speaker's Dinner?
 
 # Per-Tier Benefits
 
