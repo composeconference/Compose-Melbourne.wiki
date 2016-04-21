@@ -52,6 +52,7 @@ Wildcard-Sponsors to purchase (or provide) a capability:
 * Tickets
 * Committee Dinner?
 * Speaker's Dinner?
+* Ongoing Advertising at Meetups, etc.
 
 # Per-Tier Benefits
 
