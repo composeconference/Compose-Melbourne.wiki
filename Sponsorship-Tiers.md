@@ -57,7 +57,3 @@ Wildcard-Sponsors to purchase (or provide) a capability:
 * Committee Dinner?
 * Speaker's Dinner?
 * Ongoing Advertising at Meetups, etc.
-
-# Per-Tier Benefits
-
-TBA
