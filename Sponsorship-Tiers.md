@@ -5,32 +5,36 @@ Here are the initial ideas for sponsorship tiers, sponsorship benefits, and rela
 # Tiers
 
 * $20,000 - Super Sponsor
-  - 6 Tickets
-  - Banners at the front of the stage and in communal areas
-  - Opportunity for recruiting promotion (< 5 minutes) slot
-  - Provide stickers/swag for attendee bags
-  - Branding at the start of recorded videos
-  - Logo on slide at start of sessions, central position on website, and conference materials
+ - 8 tickets
+ - Acknowledgement at the opening of the first day
+ - Advertise upcoming workshop or event during conference
+ - Opportunity for recruiting promotion (< 5 minutes) slot
+ - Branding at the start of recorded videos
+ - Banners at the front of the stage and in communal areas
+ - Logo on slide at start of sessions, central position on website, and conference materials
+ - Provide stickers/swag for attendee bags
 
 * $10,000 - Tier 1 Sponsor
-  - 5 Tickets
-  - Banner in the communal area
-  - Logo on website, and conference materials
-  - Provide stickers/swag for attendee bags
+ - 6 tickets
+ - Branding at the start of recorded videos
+ - Banner in the communal area
+ - Logo on slide at start of sessions, central position on website, and conference materials
+ - Provide stickers/swag for attendee bags
 
 * $5,000 - Tier 2 Sponsor
-  - 4 Tickets
-  - Provide stickers/swag for attendee bags
-  - Logo on website, and conference materials
+ - 4 tickets
+ - Banner in the communal area
+ - Logo on website, and conference materials
+ - Provide stickers/swag for attendee bags
 
 * $2,000 - Tier 3 Sponsor
-  - 3 Tickets
-  - Provide stickers/swag for attendee bags
-  - Logo on website, and conference materials
+ - 3 tickets
+ - Logo on website, and conference materials
+ - Provide stickers/swag for attendee bags
 
 * $1,000 - Tier 4 Sponsor
-  - 2 Tickets
-  - Logo on website
+ - 2 tickets
+ - Logo on website
 
 
 Wildcard-Sponsors to purchase (or provide) a capability:
