@@ -42,9 +42,7 @@ Wildcard-Sponsors to purchase (or provide) a capability:
 * Catering
 * AV Recording and Editing
 * Venue
-
  - 5 minute speaking slot to promote something??
-
 * Diversity Tier (pays for Childcare, free tickets for peeps, etc). $15k
 
 # Benefits Information
