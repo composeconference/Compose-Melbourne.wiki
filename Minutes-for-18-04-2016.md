@@ -20,9 +20,9 @@
     - Committee
     - News
     - Advisory Board
-* Contact Dave Thomas (Noon)
+* ~~Contact Dave Thomas (Noon)~~
 * Graffiti Logo (NOT DOING)
-* Get the agreement signed with Ryan (DONE - Noon)
+* ~~Get the agreement signed with Ryan (DONE - Noon)~~
 * Marketing (Sarah)
 * Katie @ Facebook (NOT DOING)
 * Newsletter (Andy)
@@ -41,16 +41,16 @@
 * Next Meeting - Thursday at 5pm (All)
 * Melbourne Uni looks okay, but we're holding
 * Dave Thomas - Not Actioned
-* Compose Agreement (DONE - Noon)
-* Andrew Sorenson - Not actioned (Noon)
+* ~~Compose Agreement (DONE - Noon)~~
+* ~~Andrew Sorenson - (Noon)~~
 * Website - Not actioned (Lyndon)
-* Rewards - To discuss now (All)
-    - Review Wiki Tonight
+* ~~Rewards - To discuss now (All)~~
+    - ~~Review Wiki Tonight~~
 * Conference Cap - No 150 people should be okay - Double check seating (Andy)
 * Sponsor Limit (NO)
 * Recruiting (To Be Assigned)
 * Logos? Super Sponsors? Okay
-* Lock in Benefits Tonight (All)
+* ~~Lock in Benefits Tonight (All)~~
 
 ### Today
 
