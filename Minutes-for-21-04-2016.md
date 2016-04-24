@@ -27,13 +27,13 @@
 * Get contacts from JH - Andy
 * Reconsider Sponsorship (training vs. sponsorship)
     - "Don't make them think"
-* Jane Street - Noon
+* ~~Jane Street - Noon~~
 * Get YLJ event manager info from Dave - Noon
-* Get insurance details from Dave - Noon
+* ~~Get insurance details from Dave - Noon~~
 * Website + Kat Feedback - Lyndon + Noon
 * List of Attendees + Speakers for DT - At the end - Someone
 * Privacy Policy (Partners vs. Sponsors)
-* Pay Ryan $1 USD - Noon
+* ~~Pay Ryan $1 USD - Noon~~ (I've followed up; still waiting for details)
 
 ## Tier 2 Differentiation Brainstorming 
 
