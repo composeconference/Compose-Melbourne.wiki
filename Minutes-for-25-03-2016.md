@@ -81,7 +81,7 @@ Notes from the Committee Meeting and additional items.
 
 ## Other Thoughts
 
-* Get a CDP list to read through
+* Get a CFP list to read through
 * Compose to draft a legal agreement surrounding brand/money/etc.
 * Get someone to read over the agreement before we sign
 * Get in contact with Commbank around sponsorship (Rowan?)
