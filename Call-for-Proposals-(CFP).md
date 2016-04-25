@@ -75,7 +75,9 @@ The second day will be dedicated to workshops and unconferences.
 
 ### Workshops
 
-If you wish to run a workshop...
+If you wish to run a workshop on the second day of the conference, then
+please let us know and depending on the time and space available we will
+attempt to provide a slot.
 
 ### Unconference
 
