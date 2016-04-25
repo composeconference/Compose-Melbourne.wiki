@@ -9,3 +9,76 @@
 
 # Call for Proposals (CFP) - Draft
 
+
+[Compose Melbourne](http://www.composeconference.org/melbourne/)
+is the new sister-conference of
+[Compose Conference](http://www.composeconference.org/).
+
+We are running a two-day event in early-September this year including a
+1-track 1-day conference of talks, followed by a second day of unconference
+and workshops. We would now like to officially extend an invitation to
+speakers and presenters in our "Call for Presentations".
+
+## Feel
+
+We want Compose-Melbourne to be all about the community. We're aiming to
+help foster the growth of Typed Functional Programming in Melbourne and
+unite all interested parties to spark a unified presence and a feeling
+of camaraderie amongst Typed-FP and Theory proponents in this wonderful
+city!
+
+## Audience
+
+Typed-Functional-Programming and Programming-Language-Theory professionals
+and enthusiasts.  Newcomers, experts, anyone from other disciplines of
+fields who is interested in what Typed-FP is or how it could help them with
+their work, or simply make life more enjoyable!
+
+## Diversity
+
+As per Compose-Conference, we would also like to put an emphasis on
+soliciting a diverse set of speakers - anything you can do to distribute
+information about this CFP and encourage submissions from under-represented
+groups would be greatly appreciated. We welcome your contributions and
+encourage you to apply!
+
+## Suggested Topics
+
+Topics for proposals for presentations are invited, but not limited to
+explore the following topics:
+
+### New Languages
+
+The development of new and emerging Typed Functional Languages.
+
+### Libraries and Tools
+
+Exploring the use and development of new and underrepresented tools and
+libraries.
+
+### Production Systems
+
+2016 has seen many previously undeployed languages and systems break through
+into production. We're looking for war-stories, success-stories and sob-stories!
+
+### Theory
+
+Theory is the cutting edge of new typed functional programming. Show the world
+what is rising over the horizon.
+
+## Day-Two
+
+The second day will be dedicated to workshops and unconferences.
+
+### Workshops
+
+If you wish to run a workshop...
+
+### Unconference
+
+The unconference is by its very nature - unstructured. However, if you
+have an idea of a topic you would like to present at the unconference, then
+by all means, please let the committee know and we will include some
+information about it in the unconference proceedings description so that
+others can develop an intuition for the kind of materials that might be
+offered on the day!
