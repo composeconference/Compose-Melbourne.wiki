@@ -17,7 +17,7 @@ If possible, please keep the number of pages to a minimum to avoid dilution and 
     - [Website](https://github.com/composeconference/Compose-Melbourne)
 * Mailing Lists (Google Groups)
     - [Compose Melbourne](https://groups.google.com/forum/#!forum/composemel)
-    - [Compose Melbourne Admin](https://groups.google.com/forum/#!forum/composemel-admin)
+    - [Compose Melbourne Admin](https://groups.google.com/forum/#!forum/composemel-admin) ([composemel-admin@googlegroups.com](composemel-admin@googlegroups.com))
     - [Compose Melbourne Advisory Board](https://groups.google.com/forum/#!forum/composemel-ab)
 
 
