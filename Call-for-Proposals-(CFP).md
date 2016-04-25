@@ -19,6 +19,9 @@ We are running a two-day event in early-September this year including a
 and workshops. We would now like to officially extend an invitation to
 speakers and presenters in our "Call for Presentations".
 
+If you want to submit a proposed talk or just get in touch, please contact
+the Compose-Melbourne Committee at [composemel-admin@googlegroups.com](mailto:composemel-admin@googlegroups.com).
+
 ## Feel
 
 We want Compose-Melbourne to be all about the community. We're aiming to
