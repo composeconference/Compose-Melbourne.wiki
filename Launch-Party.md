@@ -2,7 +2,17 @@
 
 ## Venue
 
-Loop Bar?
+Loop Bar
+
+### Capacity = 170
+
+## Spiel
+
+Talk about:
+
+* CFP
+* Register!
+* Getting Talks
 
 ## Funnel
 
