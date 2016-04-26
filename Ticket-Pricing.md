@@ -14,8 +14,7 @@ Breakdown of ticket-pricing from other conferences for contrast:
 
 ## Corporate Tickets - ???
 
-This would be some kind of corporate ticket package. Might be more expensive than regular tickets,
-but add some convenience, or something?
+Some tickets are included with [Sponsorship Benefits](/composeconference/Compose-Melbourne/wiki/Sponsorship-Tiers).
 
 ## Full Price Tickets - $150
 
