@@ -40,7 +40,7 @@
 * Auspost & Rick - Andy
 * Brian @ Atlassian - Lyndon
 * Dius - Andy, Sarah, Other Andy
-* A. Sorensen - Yes, Noon
+* ~~A. Sorensen - Yes, Noon~~
 * S.... (something?) Pay? - Someone?
 * Diversity Scholarship Approval - Sarah
 
