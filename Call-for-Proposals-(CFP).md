@@ -14,21 +14,25 @@
 is the new sister-conference of
 [Compose Conference (FINALISE LINK)](http://www.composeconference.org/2016/).
 
-We are running a two-day event in early-September this year including a
+We are running a two-day event on the 1st and second of September this year including a
 1-track 1-day conference of talks, followed by a second day of unconference
-and workshops. We would now like to officially extend an invitation to
-speakers and presenters in our "Call for Presentations".
+and workshops.
+
+We would now like to officially extend an invitation to speakers and presenters
+in our "Call for Presentations".
 
 If you want to submit a proposed talk or just get in touch, please contact
 the Compose-Melbourne Committee at [composemel-admin@googlegroups.com](mailto:composemel-admin@googlegroups.com).
 
+
 ## Feel
 
-We want Compose-Melbourne to be all about the community. We're aiming to
+We want Compose Melbourne to be all about the community. We're aiming to
 help foster the growth of Typed Functional Programming in Melbourne and
 unite all interested parties to spark a unified presence and a feeling
 of camaraderie amongst Typed-FP and Theory proponents in this wonderful
 city!
+
 
 ## Audience
 
