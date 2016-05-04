@@ -26,7 +26,7 @@ If you want to submit a proposed talk or just get in touch, please contact
 the Compose-Melbourne Committee at [composemel-admin@googlegroups.com](mailto:composemel-admin@googlegroups.com).
 
 
-## Important dates
+## Important Dates
 
 - CFP Opens: ???
 - CFP Closes: ???
