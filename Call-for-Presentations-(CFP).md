@@ -68,10 +68,6 @@ We welcome *all* (new and established) contributions and encourage you to apply!
 Topics for proposals for presentations are invited, but not limited to
 explore the following topics:
 
-### Art and Music
-
-Exciting and innovative usage of functional programming language in the arts!
-
 ### New Languages
 
 The development of new and emerging Typed Functional Languages, and the toolsets
@@ -91,6 +87,10 @@ into production. We're looking for war-stories, success-stories and sob-stories!
 
 Theory is the cutting edge of new typed functional programming. Show the world
 what is rising over the horizon.
+
+### Art and Music
+
+Exciting and innovative usage of functional programming language in the arts!
 
 ## Day Two
 
