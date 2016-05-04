@@ -28,10 +28,10 @@ the Compose-Melbourne Committee at [composemel-admin@googlegroups.com](mailto:co
 
 ## Important dates
 
-CFP Opens: ???
-CFP Closes: ???
-Conference Day 1: Thursday, 1-Sep-2016
-Conference Day 2: Friday, 2-Sep-2016
+- CFP Opens: ???
+- CFP Closes: ???
+- Conference Day 1: Thursday, 1-Sep-2016
+- Conference Day 2: Friday, 2-Sep-2016
 
 
 ## Feel
