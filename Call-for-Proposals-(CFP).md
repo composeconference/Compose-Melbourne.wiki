@@ -9,6 +9,7 @@
 
 # Call for Presentations (CFP) - Draft
 
+## About
 
 [Compose Melbourne](http://www.composeconference.org/)
 is the new sister-conference of
@@ -23,6 +24,14 @@ in our "Call for Presentations".
 
 If you want to submit a proposed talk or just get in touch, please contact
 the Compose-Melbourne Committee at [composemel-admin@googlegroups.com](mailto:composemel-admin@googlegroups.com).
+
+
+## Important dates
+
+CFP Opens: ???
+CFP Closes: ???
+Conference Day 1: Thursday, 1-Sep-2016
+Conference Day 2: Friday, 2-Sep-2016
 
 
 ## Feel
@@ -41,22 +50,32 @@ and enthusiasts.  Newcomers, experts, anyone from other disciplines of
 fields who is interested in what Typed-FP is or how it could help them with
 their work, or simply make life more enjoyable!
 
+
 ## Diversity
 
 As per Compose-Conference, we would also like to put an emphasis on
 soliciting a diverse set of speakers - anything you can do to distribute
 information about this CFP and encourage submissions from under-represented
-groups would be greatly appreciated. We welcome your contributions and
-encourage you to apply!
+groups would be greatly appreciated.
+
+We welcome *all* (new and established) contributions and encourage you to apply!
+
+
+## Day One
 
 ## Suggested Topics
 
 Topics for proposals for presentations are invited, but not limited to
 explore the following topics:
 
+### Art and Music
+
+Exciting and innovative usage of functional programming language in the arts!
+
 ### New Languages
 
-The development of new and emerging Typed Functional Languages.
+The development of new and emerging Typed Functional Languages, and the toolsets
+around them.
 
 ### Libraries and Tools
 
@@ -73,19 +92,20 @@ into production. We're looking for war-stories, success-stories and sob-stories!
 Theory is the cutting edge of new typed functional programming. Show the world
 what is rising over the horizon.
 
-## Day-Two
+## Day Two
 
 The second day will be dedicated to workshops and unconferences.
 
 ### Workshops
 
 If you wish to run a workshop on the second day of the conference, then
-please let us know and depending on the time and space available we will
-attempt to provide a slot.
+please let us know. If there is a workshop that would interest you, as
+an attendee, then please also let us know. At the moment we are thinking 
+of running a introductory Haskell workshop.
 
 ### Unconference
 
-The unconference is by its very nature - unstructured. However, if you
+The unconference is - by its very nature - unstructured. However, if you
 have an idea of a topic you would like to present at the unconference, then
 by all means, please let the committee know and we will include some
 information about it in the unconference proceedings description so that
