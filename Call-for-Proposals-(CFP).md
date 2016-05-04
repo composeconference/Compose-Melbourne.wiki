@@ -7,7 +7,7 @@
  - [YOW Lambda Jam 2016 CFP](http://lambdajam.yowconference.com.au/call-for-presentations/)
  - [Compose Conference 2016 CFP](http://www.composeconference.org/2016/cfp/)
 
-# Call for Proposals (CFP) - Draft
+# Call for Presentations (CFP) - Draft
 
 
 [Compose Melbourne](http://www.composeconference.org/melbourne/)
