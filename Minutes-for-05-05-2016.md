@@ -6,3 +6,4 @@
 
 * Schedule next meeting
 * Discuss workshop arrangement, concurrent?
+* Arrange CF(Party) promotion
