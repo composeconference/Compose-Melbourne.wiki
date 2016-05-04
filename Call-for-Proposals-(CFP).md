@@ -10,9 +10,9 @@
 # Call for Presentations (CFP) - Draft
 
 
-[Compose Melbourne](http://www.composeconference.org/melbourne/)
+[Compose Melbourne](http://www.composeconference.org/)
 is the new sister-conference of
-[Compose Conference](http://www.composeconference.org/).
+[Compose Conference (FINALISE LINK)](http://www.composeconference.org/2016/).
 
 We are running a two-day event in early-September this year including a
 1-track 1-day conference of talks, followed by a second day of unconference
