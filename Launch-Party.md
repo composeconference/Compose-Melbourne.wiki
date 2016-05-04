@@ -14,6 +14,10 @@ Talk about:
 * Register!
 * Getting Talks
 
+### Jokes
+
+* Of course, there are no loops in functional programming, just recursion!
+
 ## Funnel
 
 ### Facebook Event Page
