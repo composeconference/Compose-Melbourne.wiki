@@ -111,3 +111,11 @@ by all means, please let the committee know and we will include some
 information about it in the unconference proceedings description so that
 others can develop an intuition for the kind of materials that might be
 offered on the day!
+
+## Sponsors
+
+We are seeking sponsors to support us in putting on this conference. If
+you or your company would like to sponsor us, please get in contact via
+[composemel-admin@googlegroups.com](mailto:composemel-admin@googlegroups.com).
+
+You can find our prospectus [here](https://github.com/composeconference/Compose-Melbourne/blob/master/SponsorshipProspectus.pdf).
