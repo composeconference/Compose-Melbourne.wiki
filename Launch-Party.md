@@ -22,7 +22,7 @@ Talk about:
 
 ## Funnel
 
-### Facebook Event Page
+### [Facebook](https://www.facebook.com/groups/1679002175697495/) [Event Page](https://www.facebook.com/events/1698824013707374/)
 
 ### Meetup Announcements
 
