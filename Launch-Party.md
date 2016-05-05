@@ -17,6 +17,8 @@ Talk about:
 ### Jokes
 
 * Of course, there are no loops in functional programming, just recursion!
+* Our applicative do
+* Fun made easy
 
 ## Funnel
 
