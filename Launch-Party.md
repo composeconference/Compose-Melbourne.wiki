@@ -1,8 +1,12 @@
-## Date - Tenuous - 10th of May
-
 ## Venue
 
 Loop Bar
+
+## Date
+
+6pm-9pm Thursday 
+
+19th May
 
 ### Capacity = 170
 
