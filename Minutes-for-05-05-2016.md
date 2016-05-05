@@ -53,3 +53,7 @@
 * CFParty on Website - Lyndon
 * EB Registration for Second day with option
   to attend different workshops - noon
+* Thrusday Typo on Site - Lyndon
+* Feb 4 - 5, 2016, Brooklyn, NYC
+* https://www.griffith.edu.au/__data/assets/image/0004/691447/Andrew-Sorensen.jpg headshot - lyndon
+* Write email to brian - Lyndon
