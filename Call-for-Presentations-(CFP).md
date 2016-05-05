@@ -35,6 +35,11 @@ the Compose-Melbourne Committee at [composemel-admin@googlegroups.com](mailto:co
 - Conference Day 2: Friday, 2-Sep-2016
 
 
+## Submissions
+
+* Easy Chair TODO Link
+* Via Email TODO Link
+
 ## Feel
 
 We want Compose Melbourne to be all about the community. We're aiming to
