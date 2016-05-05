@@ -17,6 +17,10 @@ Talk about:
 * CFP
 * Register!
 * Getting Talks
+* Links to
+    - The [Home Page](http://composeconference.org)
+    - EventBrite
+    - ArmChair
 
 ### Jokes
 
