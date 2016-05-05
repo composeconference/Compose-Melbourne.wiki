@@ -24,8 +24,6 @@
     - "Martin Scallop-Horderves"
 * CFP Review
 
----
-
 ## Promotion for CFParty
 
 - FB
@@ -46,3 +44,12 @@
   programming" - Noon
 * "Compose conference is all about the Typed-FP and Theory
   Community in Melbourne. And is Fun." - Lyndon
+
+## Other Items
+
+* Set up EB
+    - For registration
+    - for earlybird tickets - noon
+* CFParty on Website - Lyndon
+* EB Registration for Second day with option
+  to attend different workshops - noon
