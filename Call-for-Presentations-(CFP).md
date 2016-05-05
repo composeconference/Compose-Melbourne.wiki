@@ -15,7 +15,7 @@
 is the new sister-conference of
 [Compose Conference (FINALISE LINK)](http://www.composeconference.org/2016/).
 
-We are running a two-day event on the 1st and second of September this year including a
+We are running a two-day event on the 1st and 2nd of September this year including a
 1-track 1-day conference of talks, followed by a second day of unconference
 and workshops.
 
@@ -28,6 +28,7 @@ the Compose-Melbourne Committee at [composemel-admin@googlegroups.com](mailto:co
 
 ## Important Dates
 
+- CFP Launch Party
 - CFP Opens: ???
 - CFP Closes: ???
 - Conference Day 1: Thursday, 1-Sep-2016
