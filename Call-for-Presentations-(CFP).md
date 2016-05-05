@@ -118,4 +118,4 @@ We are seeking sponsors to support us in putting on this conference. If
 you or your company would like to sponsor us, please get in contact via
 [composemel-admin@googlegroups.com](mailto:composemel-admin@googlegroups.com).
 
-You can find our prospectus [here](https://github.com/composeconference/Compose-Melbourne/blob/master/SponsorshipProspectus.pdf).
+You can find our prospectus [here](https://github.com/composeconference/Compose-Melbourne/blob/master/ComposeMelbourneSponsorshipProspectus.pdf).
