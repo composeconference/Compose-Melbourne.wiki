@@ -8,3 +8,4 @@
 * Discuss workshop arrangement, concurrent?
 * Discuss CF(Party) promotion
 * Actions from last meeting
+* Website
