@@ -12,6 +12,7 @@
 ## About
 
 [Compose Melbourne](http://www.composeconference.org/) 2016 conference is pleased to announce its call for papers.
+
 Compose Melbourne is a new functional programming conference focused on developing the community and bringing functional programming to a wider audience. It is being held in Melbourne, Australia on the 1st and 2nd of September 2016. It is the new sister-conference of
 [Compose Conference (FINALISE LINK)](http://www.composeconference.org/2016/).
 
