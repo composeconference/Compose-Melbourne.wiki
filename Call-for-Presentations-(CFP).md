@@ -9,18 +9,16 @@
 
 # Call for Presentations (CFP) - Draft
 
-## About
+[Compose::Conference Melbourne](http://www.composeconference.org/) 2016 is pleased to announce its call for presentations.
 
-[Compose Melbourne](http://www.composeconference.org/) 2016 conference is pleased to announce its call for papers.
+Compose Melbourne is a new functional programming conference focused on developing the community and bringing functional programming to a wider audience. It is a 2-day event being held in Melbourne, Australia on the 1st and 2nd of September 2016. The first day features a single track of presentations followed by a second day of workshops and an unconference. It is the new sister-conference of the NY based
+[Compose Conference](http://www.composeconference.org/2016/). 
 
-Compose Melbourne is a new functional programming conference focused on developing the community and bringing functional programming to a wider audience. It is being held in Melbourne, Australia on the 1st and 2nd of September 2016. It is the new sister-conference of
-[Compose Conference (FINALISE LINK)](http://www.composeconference.org/2016/).
+Submit your [presentation proposal here (FIXME)](http://www.google.com/?q=Compose+Melbourne+CFP+Submission).
 
-We are running a two-day conference on the 1st and 2nd of September this year including
-1-day of talks (single track), followed by a second day of workshops and an unconference.
+## Would you like to know more?
 
-*FIXME* If you want to submit a proposed talk or just get in touch, please contact
-the Compose-Melbourne Committee at [composemel-admin@googlegroups.com](mailto:composemel-admin@googlegroups.com).
+For news and announcements, or to just get in touch, please join the [mailing list](http://groups.google.com/group/composemel).
 
 
 ## Important Dates
@@ -40,23 +38,23 @@ the Compose-Melbourne Committee at [composemel-admin@googlegroups.com](mailto:co
 ## Feel
 
 We want Compose Melbourne to be all about the community. We're aiming to
-help foster the growth of Typed Functional Programming in Melbourne and
+help foster the growth of Functional Programming in Melbourne and
 unite all interested parties to spark a unified presence and a feeling
-of camaraderie amongst Typed-FP and Theory proponents in this wonderful
+of camaraderie amongst FP and Theory proponents in this wonderful
 city!
 
 
 ## Audience
 
-Typed-Functional-Programming and Programming-Language-Theory professionals
+Functional-Programming and Programming-Language-Theory professionals
 and enthusiasts.  Newcomers, experts, anyone from other disciplines of
-fields who is interested in what Typed-FP is or how it could help them with
+fields who is interested in what FP is or how it could help them with
 their work, or simply make life more enjoyable!
 
 
 ## Diversity
 
-As per Compose-Conference, we would also like to put an emphasis on
+Just like Compose-Conference, we would also like to put an emphasis on
 soliciting a diverse set of speakers - anything you can do to distribute
 information about this CFP and encourage submissions from under-represented
 groups would be greatly appreciated.
@@ -73,7 +71,7 @@ explore the following topics:
 
 ### New Languages
 
-The development of new and emerging Typed Functional Languages, and the toolsets
+The development of new and emerging Functional Languages, and the toolsets
 around them.
 
 ### Libraries and Tools
@@ -88,7 +86,7 @@ into production. We're looking for war-stories, success-stories and sob-stories!
 
 ### Theory
 
-Theory is the cutting edge of new typed functional programming. Show the world
+Theory is the cutting edge of new functional programming. Show the world
 what is rising over the horizon.
 
 ### Art and Music
@@ -101,19 +99,18 @@ The second day will be dedicated to workshops and unconferences.
 
 ### Workshops
 
+We will be running a beginners Haskell workshop.
+
 If you wish to run a workshop on the second day of the conference, then
-please let us know. If there is a workshop that would interest you, as
-an attendee, then please also let us know. At the moment we are thinking 
-of running a introductory Haskell workshop.
+please let us know. Alternatively, if there is a workshop that would interest
+you as an attendee, then please also let us know.
 
 ### Unconference
 
-The unconference is - by its very nature - unstructured. However, if you
-have an idea of a topic you would like to present at the unconference, then
-by all means, please let the committee know and we will include some
-information about it in the unconference proceedings description so that
-others can develop an intuition for the kind of materials that might be
-offered on the day!
+Got something random you want to talk about? The unconference will run
+the second day. There will be a whiteboard with spaces where anyone
+can write their name down to speak. There's no need to bring anything
+but yourself and your ideas and speaking voice.
 
 ## Sponsors
 
