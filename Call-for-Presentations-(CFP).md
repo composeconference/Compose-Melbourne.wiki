@@ -11,13 +11,14 @@
 
 ## About
 
+Compose Melbourne is a functional programming conference focused on developing the community and bringing functional programming to a wider audience.
+
+We are running a two-day conference on the 1st and 2nd of September this year including
+1-day of talks (single track), followed by a second day of workshops and an unconference.
+
 [Compose Melbourne](http://www.composeconference.org/)
 is the new sister-conference of
 [Compose Conference (FINALISE LINK)](http://www.composeconference.org/2016/).
-
-We are running a two-day event on the 1st and 2nd of September this year including a
-1-track 1-day conference of talks, followed by a second day of unconference
-and workshops.
 
 We would now like to officially extend an invitation to speakers and presenters
 in our "Call for Presentations".
