@@ -9,10 +9,7 @@ Capacity = 170
 * CFP
 * Register!
 * Getting Talks
-* Links to
-    - The [Home Page](http://composeconference.org)
-    - EventBrite
-    - ArmChair
+* Links to Funnel Pages, etc.
 
 ### Jokes
 
