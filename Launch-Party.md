@@ -26,7 +26,7 @@ Capacity = 170
 
 ### Meetup Events
 
-* <http://www.meetup.com/clj-melb/events/231007414/> (Not Announced)
+* <http://www.meetup.com/clj-melb/events/231007414/> (Announced)
 * <http://www.meetup.com/Melbourne-Haskell-Users-Group/events/231006938/> (Not Announced)
 
 ### Mailing Lists
