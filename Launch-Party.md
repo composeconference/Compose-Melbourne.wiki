@@ -1,18 +1,10 @@
-## Venue
+## Time And Place
 
-Loop Bar
+Loop Bar, 6pm-9pm Thursday, 19th May
 
-## Date
-
-6pm-9pm Thursday 
-
-19th May
-
-### Capacity = 170
+Capacity = 170
 
 ## Spiel
-
-Talk about:
 
 * CFP
 * Register!
@@ -40,3 +32,5 @@ Talk about:
 ### Mailing Lists
 
 ### Event Brite
+
+* <https://www.eventbrite.com.au/e/compose-conference-melbourne-cfparty-tickets-25279063359>
