@@ -26,11 +26,11 @@ Capacity = 170
 
 ### Meetup Events
 
-* <http://www.meetup.com/clj-melb/events/231007414/> (Announced)
-* <http://www.meetup.com/Melbourne-Haskell-Users-Group/events/231006938/> (Announced)
+* [MHUG](http://www.meetup.com/clj-melb/events/231007414/) (Announced)
+* [clj-melb](http://www.meetup.com/Melbourne-Haskell-Users-Group/events/231006938/) (Announced)
 
 ### Mailing Lists
 
 ### Event Brite
 
-* <https://www.eventbrite.com.au/e/compose-conference-melbourne-cfparty-tickets-25279063359>
+* [Party Event](https://www.eventbrite.com.au/e/compose-conference-melbourne-cfparty-tickets-25279063359)
