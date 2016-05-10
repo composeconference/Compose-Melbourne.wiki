@@ -34,8 +34,8 @@ Talk about:
 
 ### Meetup Events
 
-* <http://www.meetup.com/clj-melb/events/231007414/>
-* <http://www.meetup.com/Melbourne-Haskell-Users-Group/events/231006938/>
+* <http://www.meetup.com/clj-melb/events/231007414/> (Not Announced)
+* <http://www.meetup.com/Melbourne-Haskell-Users-Group/events/231006938/> (Not Announced)
 
 ### Mailing Lists
 
