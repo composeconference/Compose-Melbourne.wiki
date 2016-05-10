@@ -19,7 +19,10 @@ Capacity = 170
 
 ## Funnel
 
-### [Facebook](https://www.facebook.com/groups/1679002175697495/) [Event Page](https://www.facebook.com/events/1698824013707374/)
+### Facebook
+
+* [Group](https://www.facebook.com/groups/1679002175697495/)
+* [Event Page](https://www.facebook.com/events/1698824013707374/)
 
 ### Meetup Events
 
