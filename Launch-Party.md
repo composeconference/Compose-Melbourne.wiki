@@ -32,7 +32,10 @@ Talk about:
 
 ### [Facebook](https://www.facebook.com/groups/1679002175697495/) [Event Page](https://www.facebook.com/events/1698824013707374/)
 
-### Meetup Announcements
+### Meetup Events
+
+* <http://www.meetup.com/clj-melb/events/231007414/>
+* <http://www.meetup.com/Melbourne-Haskell-Users-Group/events/231006938/>
 
 ### Mailing Lists
 
