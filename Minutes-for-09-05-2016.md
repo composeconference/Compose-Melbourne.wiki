@@ -17,7 +17,7 @@
 - EarlyBird EventBrite (20 tickets, $50)
     * Note: Deadline - Noon
 - Open full registration too - noon
-- MHUG - Lyndon (CFParty)
+- MHUG - Lyndon (CFParty) - DONE: http://www.meetup.com/Melbourne-Haskell-Users-Group/events/231006938/
 - Scala - Ken (CFParty)
 - MFUG - Lyndon (CFParty)
 - Clj-Melb - Noon (Via James) (CFParty)
