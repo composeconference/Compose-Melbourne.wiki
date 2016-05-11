@@ -31,7 +31,7 @@ Capacity = 170
 * [MHUG](http://www.meetup.com/Melbourne-Haskell-Users-Group/events/231006938/) (Announced)
 * [MFUG](http://www.meetup.com/Melbourne-Functional-User-Group-MFUG/events/231036428/) (Announced)
 * PyLadies
-* Scala
+* [MSUG](http://www.meetup.com/Melbourne-Scala-User-Group/events/231008465/)
 * Melbourne Math and Science
 
 ### Mailing Lists
