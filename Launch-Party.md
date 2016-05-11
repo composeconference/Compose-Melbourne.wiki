@@ -32,7 +32,7 @@ Capacity = 170
 * [MFUG](http://www.meetup.com/Melbourne-Functional-User-Group-MFUG/events/231036428/) (Announced)
 * PyLadies
 * [MSUG](http://www.meetup.com/Melbourne-Scala-User-Group/events/231008465/)
-* Melbourne Math and Science
+* [Melbourne Math and Science](http://www.meetup.com/The-Melbourne-Maths-and-Science-Meetup/events/231009609/)
 
 ### Mailing Lists
 
