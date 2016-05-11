@@ -16,6 +16,7 @@ Capacity = 170
 * Of course, there are no loops in functional programming, just recursion!
 * Our applicative do
 * Fun made easy
+* Come and see what we've been scheming about
 
 ## Funnel
 
