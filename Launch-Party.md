@@ -29,6 +29,9 @@ Capacity = 170
 * [clj-melb](http://www.meetup.com/clj-melb/events/231007414/) (Announced)
 * [MHUG](http://www.meetup.com/Melbourne-Haskell-Users-Group/events/231006938/) (Announced)
 * [MFUG](http://www.meetup.com/Melbourne-Functional-User-Group-MFUG/events/231036428/) (Announced)
+* PyLadies
+* Scala
+* Melbourne Math and Science
 
 ### Mailing Lists
 
