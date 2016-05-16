@@ -7,6 +7,24 @@
  - [YOW Lambda Jam 2016 CFP](http://lambdajam.yowconference.com.au/call-for-presentations/)
  - [Compose Conference 2016 CFP](http://www.composeconference.org/2016/cfp/)
 
+## Recipient List
+
+### Universities
+
+### Meetups
+
+### Mailing Lists
+
+### Friends
+
+* NICTA
+
+### Companies
+
+### Student Groups
+
+### Other Conference Lists
+
 # Call for Presentations (CFP) - Draft
 
 [Compose::Conference Melbourne](http://www.composeconference.org/) 2016 is pleased to announce its call for presentations.
