@@ -52,6 +52,8 @@ For news and announcements, or to just get in touch, please join the [mailing li
 
 ### Submission Guidelines
 
+Use YLJ Submission guidelines as an example
+
 ## Feel
 
 We want Compose Melbourne to be all about the community. We're aiming to
