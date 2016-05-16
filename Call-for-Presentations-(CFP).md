@@ -52,7 +52,26 @@ For news and announcements, or to just get in touch, please join the [mailing li
 
 ### Submission Guidelines
 
-Use YLJ Submission guidelines as an example
+Provide sufficient detail in your submission to enable the reviewers to understand your proposal and clearly identify what an attendee will gain from attending your session.
+
+You should include the following information in the submission system:
+
+* Authors - The details of each of the presenters
+* Title - Title of the presentation (please keep it brief and specific)
+* Abstract - A 300-500 word description of your presentation, ideally including...
+    - Goal
+    - Description of the Content
+    - References for Attendees
+    - Keywords - List any keywords that will help the program committee
+                 and attendees categorise your presentation. Also indicate
+                 the functional programming languages that you will be targeting.
+    - Audience - Indicate the level your talk is aimed at: Beginner, Intermediate, Advanced?
+
+Nothing upsets an audience more than a speaker that stands on stage blatantly
+promoting his or her company, product or achievements.
+
+Please keep the content of your talk on-topic and do not use this speaking
+opportunity as a sales pitch.
 
 ## Feel
 
