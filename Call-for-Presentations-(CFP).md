@@ -9,21 +9,16 @@
 
 ## Recipient List
 
-### Universities
-
-### Meetups
-
-### Mailing Lists
-
-### Friends
-
-* NICTA
-
-### Companies
-
-### Student Groups
-
-### Other Conference Lists
+* Universities
+* Meetups
+* Mailing Lists
+* Friends
+    - NICTA
+* Companies
+* Student Groups
+* Other Conference Lists
+* Reddit
+    - /r/haskell
 
 # Call for Presentations (CFP) - Draft
 
