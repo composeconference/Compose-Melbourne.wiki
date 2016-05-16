@@ -32,8 +32,6 @@
 Compose Melbourne is a new functional programming conference focused on developing the community and bringing functional programming to a wider audience. It is a 2-day event being held in Melbourne, Australia on the 29th and 30th of August 2016. The first day features a single track of presentations followed by a second day of workshops and an unconference. It is the new sister-conference of the NY based
 [Compose Conference](http://www.composeconference.org/2016/). 
 
-Submit your [presentation proposal here (FIXME)](http://www.google.com/?q=Compose+Melbourne+CFP+Submission).
-
 ## Would you like to know more?
 
 For news and announcements, or to just get in touch, please join the [mailing list](http://groups.google.com/group/composemel).
@@ -47,11 +45,12 @@ For news and announcements, or to just get in touch, please join the [mailing li
 - Conference Day 1: Thursday, 29-Aug-2016
 - Conference Day 2: Friday, 30-Aug-2016
 
-
 ## Talk and Workshop Submission
 
 * Easy Chair TODO Link
 * Via Email TODO Link
+
+### Submission Guidelines
 
 ## Feel
 
