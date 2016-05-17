@@ -2,9 +2,8 @@
 
 Loop Bar, 6pm-9pm Thursday, 19th May
 
-Eventbrite: https://www.eventbrite.com.au/e/compose-conference-melbourne-cfparty-tickets-25279063359
-
-Facebook: https://www.facebook.com/events/1698824013707374/
+* [Eventbrite](https://www.eventbrite.com.au/e/compose-conference-melbourne-cfparty-tickets-25279063359)
+* [Facebook](https://www.facebook.com/events/1698824013707374/)
 
 Capacity = 170
 
