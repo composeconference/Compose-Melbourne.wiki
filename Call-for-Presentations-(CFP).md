@@ -37,13 +37,13 @@ For news and announcements, or to just get in touch, please join the [mailing li
 
 - CFP Launch Party
 - CFP Opens: ???
-- CFP Closes: ???
+- CFP Closes: 30-Jun-2016
 - Conference Day 1: Thursday, 29-Aug-2016
 - Conference Day 2: Friday, 30-Aug-2016
 
 ## Talk and Workshop Submission
 
-* Easy Chair TODO Link
+* Easy Chair https://easychair.org/conferences/?conf=cmc2016
 * Via Email TODO Link
 
 ### Submission Guidelines
