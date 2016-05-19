@@ -5,9 +5,9 @@
 Members
 ==
 
-- Noon Silk (Chair)
-- Andy Kitchen
-- Ken Scambler
+- [Noon Silk](https://github.com/silky) (Chair)
+- [Andy Kitchen](https://github.com/andykitchen)
+- [Ken Scambler](https://github.com/kenbot)
 - Sarah Oakes
-- Les Kitchen
-- Lyndon Maydwell
+- [Les Kitchen](https://github.com/LJKitchen)
+- [Lyndon Maydwell](https://github.com/sordina)
