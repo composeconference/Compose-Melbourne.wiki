@@ -21,6 +21,12 @@ Capacity = 170
 * Fun made easy
 * Come and see what we've been scheming about
 
+### Bar Tab
+
+$400?
+
+[Wristbands to track it?](http://www.officeworks.com.au/shop/officeworks/c/office-supplies/conference-supplies/wristbands)
+
 ## Funnel
 
 ### Facebook
