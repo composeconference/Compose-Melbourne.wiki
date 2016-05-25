@@ -28,6 +28,8 @@
 Compose Melbourne is a new functional programming conference focused on developing the community and bringing functional programming to a wider audience. It is a 2-day event being held in Melbourne, Australia on the 29th and 30th of August 2016. The first day features a single track of presentations followed by a second day of workshops and an unconference. It is the new sister-conference of the NY based
 [Compose Conference](http://www.composeconference.org/2016/). 
 
+[Submit your presentation proposal here](https://easychair.org/conferences/?conf=cmc2016).
+
 ## Would you like to know more?
 
 For news and announcements, or to just get in touch, please join the [mailing list](http://groups.google.com/group/composemel).
@@ -35,16 +37,19 @@ For news and announcements, or to just get in touch, please join the [mailing li
 
 ## Important Dates
 
-- CFP Launch Party
-- CFP Opens: ???
-- CFP Closes: Wednesday, 30-Jun-2016
-- Conference Day 1: Thursday, 29-Aug-2016
-- Conference Day 2: Friday, 30-Aug-2016
+* CFP Launch Party - 19th May
+* CFP Opens - 19th May
+* CFP Closes - June 30th
+* Notify Presenters - July 15th
+* Conference Day 1: Presentations - Monday, 29-Aug-2016
+* Conference Day 2: Unconference - Tuesday, 30-Aug-2016
 
 ## Talk and Workshop Submission
 
-* Easy Chair: https://easychair.org/conferences/?conf=cmc2016
-* Via Email TODO Link
+Submit a Presentation Proposal via [Easy Chair](https://easychair.org/conferences/?conf=cmc2016).
+
+Or... [contact us via email](mailto:composemel-admin@googlegroups.com)
+with your proposed presentation at composemel-admin@googlegroups.com.
 
 ### Submission Guidelines
 
@@ -98,10 +103,8 @@ We welcome *all* (new and established) contributions and encourage you to apply!
 
 ## Day One
 
-## Suggested Topics
-
-Topics for proposals for presentations are invited, but not limited to
-explore the following topics:
+All topics for proposals for presentations are invited,
+but not limited to explore the following topics:
 
 ### New Languages
 
