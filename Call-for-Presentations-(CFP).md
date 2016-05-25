@@ -59,14 +59,12 @@ You should include the following information in the submission system:
 
 * Authors - The details of each of the presenters
 * Title - Title of the presentation (please keep it brief and specific)
-* Abstract - A 300-500 word description of your presentation, ideally including...
+* Abstract - A 300-500 word description of your presentation, including...
+    - Description of the content
     - Goal
-    - Description of the Content
-    - References for Attendees
     - Keywords - List any keywords that will help the program committee
                  and attendees categorise your presentation. Also indicate
                  the functional programming languages that you will be targeting.
-    - Audience - Indicate the level your talk is aimed at: Beginner, Intermediate, Advanced?
 
 Nothing upsets an audience more than a speaker that stands on stage blatantly
 promoting his or her company, product or achievements.
