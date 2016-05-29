@@ -1,4 +1,5 @@
 May
+- [27-05-2016](https://github.com/composeconference/Compose-Melbourne/wiki/Minutes-for-27-05-2016)
 - [23-05-2016](https://github.com/composeconference/Compose-Melbourne/wiki/Minutes-for-23-05-2016)
 - [16-05-2016](https://github.com/composeconference/Compose-Melbourne/wiki/Minutes-for-16-05-2016)
 - [12-05-2016](https://github.com/composeconference/Compose-Melbourne/wiki/Minutes-for-12-05-2016)
