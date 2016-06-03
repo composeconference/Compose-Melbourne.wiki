@@ -17,19 +17,19 @@
 ## Actions
 
 * FAQ Page - Noon
-* Logos for Languages
-* Revise words around static typing
-    - Check with Compose NY - Lyndon
+* ~~Logos for Languages~~
+* ~~Revise words around static typing~~
+    - ~~Check with Compose NY - Lyndon~~
 * Get list of Keynote speaker prospects onto trello - Ken
 * Contact new Keynotes - All
-* Announce at Scala - Ken
-* RMiT Insurance
+* ~~Announce at Scala - Ken~~
+* RMIT Insurance
 * Day 2 Venue
-* Videographer Quote - Les
+* ~~Videographer Quote - Les~~
 * Registrations for Haskell Workshop
 * Minutes to AB - Lyndon
 * Examples of Workshop
-* CFP Revision - Ken
+* ~~CFP Revision - Ken~~
     - Feedback from:
     - Andy Marks
     - Sarah Oakes
