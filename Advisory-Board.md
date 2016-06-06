@@ -9,3 +9,4 @@ Members
 - Bianca Gibson
 - Bernard James Pope
 - James Harland
+- Javier Candeira
