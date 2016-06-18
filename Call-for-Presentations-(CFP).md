@@ -1,3 +1,5 @@
+<!--
+
 ## Examples:
 
  - [Compose CFP](https://mail.haskell.org/pipermail/haskell-cafe/2014-November/116955.html)
@@ -7,12 +9,15 @@
  - [YOW Lambda Jam 2016 CFP](http://lambdajam.yowconference.com.au/call-for-presentations/)
  - [Compose Conference 2016 CFP](http://www.composeconference.org/2016/cfp/)
 
+-->
+
 ## Recipient List
 
 * Compose website
 * Universities
 * Meetups
 * Mailing Lists
+    - [Mercury Mailing List](http://lists.mercurylang.org/archives/ads/2016/000003.html)
 * Friends
     - NICTA
 * Companies
