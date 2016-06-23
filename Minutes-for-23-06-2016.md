@@ -2,11 +2,11 @@
 
 ## Agenda
 
-1) Next week's meeting - Tuesday (Only expecting 3 to attend)
-2) Workshops &amp; Talks
-3) Day 2
-4) Videographer
-5) Sponsor Media Packs
+1 - Next week's meeting - Tuesday (Only expecting 3 to attend)
+2 - Workshops &amp; Talks
+3 - Day 2
+4 - Videographer
+5 - Sponsor Media Packs
 
 
 ## Actions
