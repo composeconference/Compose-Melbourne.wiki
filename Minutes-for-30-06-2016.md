@@ -6,5 +6,6 @@
 * Haskell Meetup Tonight
 * Extending CFP
 * Javier Trello
+* Gershom's videographer
 
 # Actions
