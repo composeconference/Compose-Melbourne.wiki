@@ -5,5 +5,6 @@
 * Stickers
 * Haskell Meetup Tonight
 * Extending CFP
+* Javier Trello
 
 # Actions
