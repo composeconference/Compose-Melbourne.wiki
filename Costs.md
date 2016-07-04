@@ -8,6 +8,12 @@
 * Hotels
 * Misc
 
+## Name Tags
+
+* Badges
+* Lanyards
+* Hello my name is
+
 ## Branding
 
 * Banners
