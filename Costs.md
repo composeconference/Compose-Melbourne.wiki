@@ -24,3 +24,13 @@
 
 * Drinks
 * Food
+
+## Party Stuff
+
+* Dinner
+* After Party
+
+## Insurance
+
+* Venue - Covered by RMIT
+* Indemnity - Unknown
