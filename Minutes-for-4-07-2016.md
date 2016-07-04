@@ -2,6 +2,7 @@
 
 ## Agenda
 
+* Next Meeting
 * Speakers have a special kind of ticket/promo code?
 * Mailing list subscription
 * Put out a comms release for speakers, attendees to major groups and sponsors
