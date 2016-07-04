@@ -8,6 +8,11 @@
 * Hotels
 * Misc
 
+## Media
+
+* Videographer
+* Graphic Design
+
 ## Name Tags
 
 * Badges
