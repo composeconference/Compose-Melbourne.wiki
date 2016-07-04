@@ -8,3 +8,4 @@
 * Reach out to podcasts
     - Haskellcast - <http://www.haskellcast.com/>
     - Functional Geekery - <https://www.functionalgeekery.com/category/podcasts/>
+    - Papers we Love
