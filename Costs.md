@@ -1,6 +1,6 @@
 ## Advertising
 
-* Etc.
+* Stickers
 
 ## Speakers
 
