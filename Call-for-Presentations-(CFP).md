@@ -18,6 +18,8 @@
 * Meetups
 * Mailing Lists
     - [Mercury Mailing List](http://lists.mercurylang.org/archives/ads/2016/000003.html)
+    - Haskell-Cafe
+    - Haskell-Art
 * Friends
     - NICTA
 * Companies
