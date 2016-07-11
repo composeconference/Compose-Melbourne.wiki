@@ -11,18 +11,21 @@ Not a judgement of quality, but useful for later pruning.
 * New Languages
 * Web
 * Graphics
+* Artistic Component
 * Evangelism Component
 
 ## Things to consider
 
 Pros:
 
-* The breadth of appeal of the Presentation
-* Applications outside of specific language/library
-
-Cons:
-
-* Lack of ambition (might be better suited to a smaller audience)
+* Wide breadth of appeal
+* Wide breadth of application
+* Great Ambition
+* Novelty
+* Polish (hard to determine from proposal)
+* Clarity
+* Substance
+* Structure
 
 ## Things not to consider
 
