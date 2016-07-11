@@ -19,6 +19,7 @@ Not a judgement of quality, but useful for later pruning.
 * Breadth of application
 * Ambition
 * Novelty
+* Language-Specificity
 * Polish (hard to determine from proposal)
 * Clarity
 * Substance
