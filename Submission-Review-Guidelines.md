@@ -20,7 +20,7 @@ Pros:
 
 * Wide breadth of appeal
 * Wide breadth of application
-* Great Ambition
+* Ambition
 * Novelty
 * Polish (hard to determine from proposal)
 * Clarity
