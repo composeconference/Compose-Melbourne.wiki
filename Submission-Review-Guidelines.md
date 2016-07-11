@@ -15,8 +15,6 @@ Not a judgement of quality, but useful for later pruning.
 
 ## Things to consider
 
-Pros:
-
 * Breadth of appeal
 * Breadth of application
 * Ambition
