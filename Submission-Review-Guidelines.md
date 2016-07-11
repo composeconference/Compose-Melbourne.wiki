@@ -4,15 +4,14 @@
 Not a judgement of quality, but useful for later pruning.
 
 * Beginner-Friendliness
-* Language-Specificity
-* Real World Applicativeness
-* Type Theory
+* Real World Application
+* Type Theory 
 * Proofs
 * New Languages
 * Web
 * Graphics
-* Artistic Component
-* Evangelism Component
+* Artistic
+* Evangelism
 
 ## Things to consider
 
