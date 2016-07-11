@@ -26,6 +26,7 @@ Pros:
 * Clarity
 * Substance
 * Structure
+* Freshness (has the talk been given before?)
 
 ## Things not to consider
 
