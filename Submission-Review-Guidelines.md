@@ -18,8 +18,8 @@ Not a judgement of quality, but useful for later pruning.
 
 Pros:
 
-* Wide breadth of appeal
-* Wide breadth of application
+* Breadth of appeal
+* Breadth of application
 * Ambition
 * Novelty
 * Polish (hard to determine from proposal)
