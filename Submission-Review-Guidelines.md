@@ -18,6 +18,7 @@ Not a judgement of quality, but useful for later pruning.
 Pros:
 
 * The breadth of appeal of the Presentation
+* Applications outside of specific language/library
 
 Cons:
 
