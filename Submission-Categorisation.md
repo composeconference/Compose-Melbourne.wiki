@@ -52,7 +52,7 @@ Doesn't make any value judgements, just categorisation. Judgement is reserved fo
 | 15  | .scl |                     |
 | 16  | .scl |                     |
 | 17  | .elm | 18(A)               |
-| 18  | .coq | 17(A)               |
+| 18  | .coq | 17(A)               | | | | Y |
 | 19  |      |                     |
 | 20  | .m   |                     |
 | 21  | .stz |                     |
