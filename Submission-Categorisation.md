@@ -18,6 +18,9 @@ Doesn't make any value judgements, just categorisation. Judgement is reserved fo
 | Graph | Graphical
 | Art | Artistic
 | Evan | Evangelical
+
+| Language Key | Language |
+| --- | --- |
 | .hs | Haskell
 | .scl | Scala
 | .elm | Elm
@@ -26,12 +29,9 @@ Doesn't make any value judgements, just categorisation. Judgement is reserved fo
 | .pwn | Pawns
 | .m | Mercury
 | .stz | Stanza
+| .coq | Coq
 
-Haskell: 5, 9, 10, 12, 13
-Scala:   4, 8, 11, 15, 16
-Elm:     1, 17
-Multi-language: 7 (PureScript, Haskell, Scala, Java)
-Other: 2, 20, 21
+
 
 | ID  | Lang | Rel | Begin | RWA | TT  | Proof | NL  | Web | Graph | Art | Evan |
 | --- | ---  | --- | ---   | --- | --- | ---   | --- | --- | ---   | --- | ---  |
@@ -52,7 +52,7 @@ Other: 2, 20, 21
 | 15  | .scl |                     |
 | 16  | .scl |                     |
 | 17  | .elm |                     |
-| 18  |      |                     |
+| 18  | .coq |                     |
 | 19  |      |                     |
 | 20  | .m   |                     |
 | 21  | .stz |                     |
