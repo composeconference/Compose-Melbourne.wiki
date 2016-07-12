@@ -12,7 +12,7 @@ Doesn't make any value judgements, just categorisation. Judgement is reserved fo
 | Begin | Beginner Friendliness
 | RWA | Real World Applications
 | TT | Type Theory
-| Proof | Proofs
+| Prf | Proofs
 | NL | New Language
 | Web | Web Application
 | GFX | Graphical
