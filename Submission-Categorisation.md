@@ -15,7 +15,7 @@ Doesn't make any value judgements, just categorisation. Judgement is reserved fo
 | Proof | Proofs
 | NL | New Language
 | Web | Web Application
-| Graph | Graphical
+| GFX | Graphical
 | Art | Artistic
 | Evan | Evangelical
 
@@ -33,7 +33,7 @@ Doesn't make any value judgements, just categorisation. Judgement is reserved fo
 
 
 
-| ID  | Lang | Rel | Begin | RWA | TT  | Proof | NL  | Web | Graph | Art | Evan |
+| ID  | Lang | Rel | Begin | RWA | TT  | Proof | NL  | Web | GFX | Art | Evan |
 | --- | ---  | --- | ---   | --- | --- | ---   | --- | --- | ---   | --- | ---  |
 | 1   | .elm |                     |
 | 2   | .pwn | 14(A)               |
