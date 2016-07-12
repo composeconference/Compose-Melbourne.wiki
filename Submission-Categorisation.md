@@ -5,8 +5,8 @@ Don't reference the titles or authors here, just the submission ID.
 | Key | Meaning |
 | --- | ---  |
 | ID | Submission ID
-| Lang | Programming Languages Used
 | Rel | Related Submission IDs
+| Lang | Programming Languages Used
 | Begin | Beginner Friendliness
 | RWA | Real World Applications
 | TT | Type Theory
@@ -16,6 +16,12 @@ Don't reference the titles or authors here, just the submission ID.
 | Graph | Graphical
 | Art | Artistic
 | Evan | Evangelical
+
+Haskell: 5, 9, 10, 12, 13
+Scala: 4, 8, 11, 15, 16
+Elm: 1, 17
+Multi-language: 7 (PureScript, Haskell, Scala, Java)
+Other: 2, 20, 21
 
 | ID  | Lang | Rel | Begin | RWA | TT  | Proof | NL  | Web | Graph | Art | Evan |
 | --- | ---  | --- | ---   | --- | --- | ---   | --- | --- | ---   | --- | ---  |
