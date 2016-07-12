@@ -36,6 +36,7 @@ Doesn't make any value judgements, just categorisation. Judgement is reserved fo
 | .hol | HOL
 | .pls | Plasma
 | .rb  | Ruby
+| .sft | Swift
 
 | ID  | Lng                  | Rel         | Bgn | RWA | TT  | Prf | NL  | Web | GFX | Art | Evn  | LC  |
 | --- | ---                  | ---         | --- | --- | --- | --- | --- | --- | --- | --- | ---  | --- |
@@ -58,15 +59,15 @@ Doesn't make any value judgements, just categorisation. Judgement is reserved fo
 | 17  | .elm                 | 18(A)       |     |     |     |     |     |     |     |     |      |
 | 18  | .coq                 | 17(A)       |     |     |     | Prf |     |     |     |     |      |
 | 19  | .pls                 | 20(C)       |     | RWA |     |     | NL  |     |     |     |      |
-| 20  | .m                   | 19(C)       |     |     |     |     |     |     |     |     |      |
-| 21  | .stz                 |             |     |     |     |     |     |     |     |     |      |
+| 20  | .m                   | 19(C)       |     |     |     |     | NL  |     |     |     |      |
+| 21  | .stz                 |             |     |     |     |     | NL  |     |     |     |      |
 | 22  | .hs .rb              |             |     | RWA | TT  |     |     |     |     |     | Evn  | LC
 | 23  | .scl                 | 16(C)       | Bgn | RWA |     |     |     |     |     |     | Evn  |
 | 24  | .hs                  |             |     | RWA |     |     |     |     |     |     |      | LC
-| 25  |                      | 26(A)       |     |     |     |     |     |     |     |     |      |
+| 25  | .hs                  | 26(A)       | Bgn | RWA | TT  |     |     |     |     |     |      |
 | 26  | .purs .hs            | 25(A)       |     |     |     | Prf |     |     |     |     |      |
-| 27  |                      | 29(A)       |     |     |     |     |     |     |     |     |      |
-| 28  |                      |             |     |     |     |     |     |     |     |     |      |
-| 29  |                      | 27(A)       |     |     |     |     |     |     |     |     |      |
-| 30  |                      |             |     |     |     |     |     |     |     |     |      |
-| 31  |                      |             |     |     |     |     |     |     |     |     |      |
+| 27  | .hs                  | 29(A)       |     | RWA | TT  |     |     |     |     |     |      | LC
+| 28  | .sft                 |             | Bgn | RWA |     |     |     |     |     |     | Evn  |
+| 29  | Unknown              | 27(A)       | Bgn |     | TT  |     |     |     |     |     |      | LC
+| 30  | .purs                |             | Bgn | RWA |     |     |     | Web |     |     |      | LC
+| 31  | .hs                  |             |     | RWA |     |     |     | Web |     |     |      | LC
