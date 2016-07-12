@@ -35,6 +35,7 @@ Doesn't make any value judgements, just categorisation. Judgement is reserved fo
 | .isa | Isabelle
 | .hol | HOL
 | .pls | Plasma
+| .rb  | Ruby
 
 | ID  | Lng                  | Rel     | Bgn   | RWA | TT  | Prf | NL  | Web | GFX   | Art | Evn  | LC  |
 | --- | ---                  | ---     | ---   | --- | --- | --- | --- | --- | ---   | --- | ---  | --- |
@@ -59,7 +60,7 @@ Doesn't make any value judgements, just categorisation. Judgement is reserved fo
 | 19  | .pls                 | 20(C)   |       | RWA |     |     | NL  |     |       |     |      |
 | 20  | .m                   | 19(C)   |       |     |     |     |     |     |       |     |      |
 | 21  | .stz                 |         |       |     |     |     |     |     |       |     |      |
-| 22  |                      |         |       |     |     |     |     |     |       |     |      |
+| 22  | .hs .rb              |         |       | RWA | TT  |     |     |     |       |     | Evn  | LC
 | 23  |                      |         |       |     |     |     |     |     |       |     |      |
 | 24  |                      |         |       |     |     |     |     |     |       |     |      |
 | 25  |                      | 26(A)   |       |     |     |     |     |     |       |     |      |
