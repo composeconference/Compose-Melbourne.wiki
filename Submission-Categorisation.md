@@ -2,8 +2,22 @@ A table of submission categories to allow for post-review pruning.
 
 Don't reference the titles or authors here, just the submission ID.
 
+| Key | Meaning |
+| --- | ---  |
+| ID | Submission ID
+| Lang | Programming Languages Used
+| Rel | Related Submission IDs
+| Begin | Beginner Friendliness
+| RWA | Real World Applications
+| TT | Type Theory
+| Proof | Proofs
+| NL | New Language
+| Web | Web Application
+| Graph | Graphical
+| Art | Artistic
+| Evan | Evangelical
 
-| Submission ID | Languages | Related Submissions |
+| ID | Lang | Rel | Begin | RWA | TT | Proof | NL | Web | Graph | Art | Evan |
 | ---           | ---       | ---                 |
 | 1             |           |                     |
 | 2             |           |                     |
