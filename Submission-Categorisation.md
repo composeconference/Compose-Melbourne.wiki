@@ -7,7 +7,7 @@ Doesn't make any value judgements, just categorisation. Judgement is reserved fo
 | Key | Meaning |
 | --- | ---  |
 | ID | Submission ID
-| Rel | Related Submission IDs (A) Indicates related by author (T) Indicates related by topic
+| Rel | Related Submission IDs (A) Indicates related by author (T) Indicates related by topic (C) Related by Company
 | Lang | Programming Languages Used
 | Begin | Beginner Friendliness
 | RWA | Real World Applications
@@ -46,8 +46,8 @@ Doesn't make any value judgements, just categorisation. Judgement is reserved fo
 | 9   | .hs  |                     |
 | 10  | .hs  |                     |
 | 11  | .scl |                     |
-| 12  | .hs  |                     |
-| 13  | .hs  |                     |
+| 12  | .hs  | 13(C)               |
+| 13  | .hs  | 12(C)               |
 | 14  |      | 2(A)                |
 | 15  | .scl |                     |
 | 16  | .scl |                     |
