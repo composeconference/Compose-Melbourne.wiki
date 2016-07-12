@@ -62,7 +62,7 @@ Doesn't make any value judgements, just categorisation. Judgement is reserved fo
 | 21  | .stz                 |             |     |     |     |     |     |     |     |     |      |
 | 22  | .hs .rb              |             |     | RWA | TT  |     |     |     |     |     | Evn  | LC
 | 23  | .scl                 | 16(C)       | Bgn | RWA |     |     |     |     |     |     | Evn  |
-| 24  |                      |             |     |     |     |     |     |     |     |     |      |
+| 24  | .hs                  |             |     | RWA |     |     |     |     |     |     |      | LC
 | 25  |                      | 26(A)       |     |     |     |     |     |     |     |     |      |
 | 26  | .purs .hs            | 25(A)       |     |     |     | Prf |     |     |     |     |      |
 | 27  |                      | 29(A)       |     |     |     |     |     |     |     |     |      |
