@@ -41,7 +41,7 @@ Doesn't make any value judgements, just categorisation. Judgement is reserved fo
 | ID  | Lng                  | Rel         | Bgn | RWA | TT  | Prf | NL  | Web | GFX | Art | Evn  | LC  |
 | --- | ---                  | ---         | --- | --- | --- | --- | --- | --- | --- | --- | ---  | --- |
 | 1   | .elm                 |             |     |     |     |     |     |     |     |     |      |
-| 2   | .pwn                 | 14(A)       |     |     |     |     |     |     |     |     |      |
+| 2   | .pwn                 | 14(A)       |     |     |     |     | NL  |     |     |     |      |
 | 3   | .clj                 |             |     | RWA |     |     |     | Web |     |     |      |
 | 4   | .scl                 |             |     |     |     |     |     |     |     |     |      |
 | 5   | .hs                  |             |     |     |     |     |     |     |     |     |      |
