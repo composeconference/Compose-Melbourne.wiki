@@ -17,8 +17,8 @@ Don't reference the titles or authors here, just the submission ID.
 | Art | Artistic
 | Evan | Evangelical
 
-| ID | Lang | Rel | Begin | RWA | TT | Proof | NL | Web | Graph | Art | Evan |
-| ---           | ---       | ---                 |
+| ID  | Lang | Rel | Begin | RWA | TT  | Proof | NL  | Web | Graph | Art | Evan |
+| --- | ---  | --- | ---   | --- | --- | ---   | --- | --- | ---   | --- | ---  |
 | 1             |           |                     |
 | 2             |           |                     |
 | 3             |           |                     |
