@@ -17,22 +17,29 @@ Don't reference the titles or authors here, just the submission ID.
 | Art | Artistic
 | Evan | Evangelical
 | .hs | Haskell
+| .scl | Scala
+| .elm | Elm
+| .purs | PureScript
+| .java | Java
+| .pwn | Pawns
+| .m | Mercury
+| .stz | Stanza
 
 Haskell: 5, 9, 10, 12, 13
-Scala: 4, 8, 11, 15, 16
-Elm: 1, 17
+Scala:   4, 8, 11, 15, 16
+Elm:     1, 17
 Multi-language: 7 (PureScript, Haskell, Scala, Java)
 Other: 2, 20, 21
 
 | ID  | Lang | Rel | Begin | RWA | TT  | Proof | NL  | Web | Graph | Art | Evan |
 | --- | ---  | --- | ---   | --- | --- | ---   | --- | --- | ---   | --- | ---  |
-| 1   |      |                     |
-| 2   |      |                     |
+| 1   | .elm |                     |
+| 2   | .pwn |                     |
 | 3   |      |                     |
 | 4   | .scl |                     |
 | 5   | .hs  |                     |
 | 6   |      |                     |
-| 7   |      |                     |
+| 7   | .hs .purs .scl .java |     |
 | 8   | .scl |                     |
 | 9   | .hs  |                     |
 | 10  | .hs  |                     |
@@ -42,11 +49,11 @@ Other: 2, 20, 21
 | 14  |      |                     |
 | 15  | .scl |                     |
 | 16  | .scl |                     |
-| 17  |           |                     |
-| 18  |           |                     |
-| 19  |           |                     |
-| 20  |           |                     |
-| 21  |           |                     |
+| 17  | .elm |                     |
+| 18  |      |                     |
+| 19  |      |                     |
+| 20  | .m   |                     |
+| 21  | .stz |                     |
 | 22  |           |                     |
 | 23  |           |                     |
 | 24  |           |                     |
