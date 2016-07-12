@@ -34,15 +34,16 @@ Doesn't make any value judgements, just categorisation. Judgement is reserved fo
 | .clj | Clojure
 | .isa | Isabelle
 | .hol | HOL
+| .pls | Plasma
 
 | ID  | Lng                  | Rel     | Bgn   | RWA | TT  | Prf | NL  | Web | GFX   | Art | Evn  | LC  |
 | --- | ---                  | ---     | ---   | --- | --- | --- | --- | --- | ---   | --- | ---  | --- |
 | 1   | .elm                 |         |       |     |     |     |     |     |       |     |      |
 | 2   | .pwn                 | 14(A)   |       |     |     |     |     |     |       |     |      |
-| 3   | .clj                 |         |       | Y   |     |     |     | Y   |       |     |      |
+| 3   | .clj                 |         |       | RWA |     |     |     | Web |       |     |      |
 | 4   | .scl                 |         |       |     |     |     |     |     |       |     |      |
 | 5   | .hs                  |         |       |     |     |     |     |     |       |     |      |
-| 6   | .isa .hol            |         |       | Y   | Y   | Y   |     |     |       |     |      |
+| 6   | .isa .hol            |         |       | RWA | TT  | Prf |     |     |       |     |      | LC
 | 7   | .hs .purs .scl .java |         |       |     |     |     |     |     |       |     |      |
 | 8   | .scl                 |         |       |     |     |     |     |     |       |     |      |
 | 9   | .hs                  |         |       |     |     |     |     |     |       |     |      |
@@ -50,19 +51,19 @@ Doesn't make any value judgements, just categorisation. Judgement is reserved fo
 | 11  | .scl                 |         |       |     |     |     |     |     |       |     |      |
 | 12  | .hs                  | 13(C)   |       |     |     |     |     |     |       |     |      |
 | 13  | .hs                  | 12(C)   |       |     |     |     |     |     |       |     |      |
-| 14  | N/A                  | 2(A)    |       |     |     | Y   |     |     |       |     |      |
+| 14  | N/A                  | 2(A)    |       |     |     | Prf |     |     |       |     |      |
 | 15  | .scl                 | 16(A)   |       |     |     |     |     |     |       |     |      |
 | 16  | .scl                 | 15(A)   |       |     |     |     |     |     |       |     |      |
 | 17  | .elm                 | 18(A)   |       |     |     |     |     |     |       |     |      |
-| 18  | .coq                 | 17(A)   |       |     |     | Y   |     |     |       |     |      |
-| 19  |                      |         |       |     |     |     |     |     |       |     |      |
-| 20  | .m                   |         |       |     |     |     |     |     |       |     |      |
+| 18  | .coq                 | 17(A)   |       |     |     | Prf |     |     |       |     |      |
+| 19  | .pls                 | 20(C)   |       | RWA |     |     | NL  |     |       |     |      |
+| 20  | .m                   | 19(C)   |       |     |     |     |     |     |       |     |      |
 | 21  | .stz                 |         |       |     |     |     |     |     |       |     |      |
 | 22  |                      |         |       |     |     |     |     |     |       |     |      |
 | 23  |                      |         |       |     |     |     |     |     |       |     |      |
 | 24  |                      |         |       |     |     |     |     |     |       |     |      |
 | 25  |                      | 26(A)   |       |     |     |     |     |     |       |     |      |
-| 26  | .purs .hs            | 25(A)   |       |     |     | Y   |     |     |       |     |      |
+| 26  | .purs .hs            | 25(A)   |       |     |     | Prf |     |     |       |     |      |
 | 27  |                      | 29(A)   |       |     |     |     |     |     |       |     |      |
 | 28  |                      |         |       |     |     |     |     |     |       |     |      |
 | 29  |                      | 27(A)   |       |     |     |     |     |     |       |     |      |
