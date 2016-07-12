@@ -36,7 +36,7 @@ Doesn't make any value judgements, just categorisation. Judgement is reserved fo
 | ID  | Lang | Rel | Begin | RWA | TT  | Proof | NL  | Web | Graph | Art | Evan |
 | --- | ---  | --- | ---   | --- | --- | ---   | --- | --- | ---   | --- | ---  |
 | 1   | .elm |                     |
-| 2   | .pwn |                     |
+| 2   | .pwn | 14(A)               |
 | 3   |      |                     |
 | 4   | .scl |                     |
 | 5   | .hs  |                     |
@@ -48,7 +48,7 @@ Doesn't make any value judgements, just categorisation. Judgement is reserved fo
 | 11  | .scl |                     |
 | 12  | .hs  |                     |
 | 13  | .hs  |                     |
-| 14  |      |                     |
+| 14  |      | 2(A)                |
 | 15  | .scl |                     |
 | 16  | .scl |                     |
 | 17  | .elm | 18(A)               |
