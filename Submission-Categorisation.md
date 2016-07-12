@@ -8,8 +8,8 @@ Doesn't make any value judgements, just categorisation. Judgement is reserved fo
 | --- | ---  |
 | ID | Submission ID
 | Rel | Related Submission IDs (A) Indicates related by author (T) Indicates related by topic (C) Related by Company
-| Lang | Programming Languages Used
-| Begin | Beginner Friendliness
+| Lng | Programming Languages Used
+| Bgn | Beginner Friendliness
 | RWA | Real World Applications
 | TT | Type Theory
 | Prf | Proofs
@@ -17,7 +17,7 @@ Doesn't make any value judgements, just categorisation. Judgement is reserved fo
 | Web | Web Application
 | GFX | Graphical
 | Art | Artistic
-| Evan | Evangelical
+| Evn | Evangelical
 | LC | Live-Coding / Demo
 
 | Language Key | Language |
@@ -35,7 +35,7 @@ Doesn't make any value judgements, just categorisation. Judgement is reserved fo
 | .isa | Isabelle
 | .hol | HOL
 
-| ID  | Lang                 | Rel     | Begin | RWA | TT  | Prf | NL  | Web | GFX   | Art | Evan | LC  |
+| ID  | Lng                  | Rel     | Bgn   | RWA | TT  | Prf | NL  | Web | GFX   | Art | Evn  | LC  |
 | --- | ---                  | ---     | ---   | --- | --- | --- | --- | --- | ---   | --- | ---  | --- |
 | 1   | .elm                 |         |       |     |     |     |     |     |       |     |      |
 | 2   | .pwn                 | 14(A)   |       |     |     |     |     |     |       |     |      |
