@@ -49,8 +49,8 @@ Doesn't make any value judgements, just categorisation. Judgement is reserved fo
 | 12  | .hs  | 13(C)               |
 | 13  | .hs  | 12(C)               |
 | 14  |      | 2(A)                |
-| 15  | .scl |                     |
-| 16  | .scl |                     |
+| 15  | .scl | 16(A)               |
+| 16  | .scl | 15(A)               |
 | 17  | .elm | 18(A)               |
 | 18  | .coq | 17(A)               | | | | Y |
 | 19  |      |                     |
