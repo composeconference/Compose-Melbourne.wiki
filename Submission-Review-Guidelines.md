@@ -1,5 +1,9 @@
 
+
+
 ## Categorization of the Presentation
+
+Categories for each submission listed on [[Submission-Categorisation]].
 
 Not a judgement of quality, but useful for later pruning.
 
