@@ -2,6 +2,8 @@ A table of submission categories to allow for post-review pruning.
 
 Don't reference the titles or authors here, just the submission ID.
 
+Doesn't make any value judgements, just categorisation. Judgement is reserved for EasyChair review process.
+
 | Key | Meaning |
 | --- | ---  |
 | ID | Submission ID
