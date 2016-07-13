@@ -11,7 +11,7 @@ Doesn't make any value judgements, just categorisation. Judgement is reserved fo
 | Lng | Programming Languages Used
 | Bgn | Beginner Friendliness
 | RWA | Real World Applications
-| TT | Type Theory
+| PLT | Programming Language Theory (Type Theory, Etc.)
 | Prf | Proofs
 | NL | New Language
 | Web | Web Application
@@ -38,14 +38,14 @@ Doesn't make any value judgements, just categorisation. Judgement is reserved fo
 | .rb  | Ruby
 | .sft | Swift
 
-| ID  | Lng                  | Rel         | Bgn | RWA | TT  | Prf | NL  | Web | GFX | Art | Evn  | LC  |
+| ID  | Lng                  | Rel         | Bgn | RWA | PLT | Prf | NL  | Web | GFX | Art | Evn  | LC  |
 | --- | ---                  | ---         | --- | --- | --- | --- | --- | --- | --- | --- | ---  | --- |
 | 1   | .elm                 |             |     |     |     |     |     |     |     |     |      |
 | 2   | .pwn                 | 14(A)       |     |     |     |     | NL  |     |     |     |      |
 | 3   | .clj                 |             |     | RWA |     |     |     | Web |     |     |      |
 | 4   | .scl                 |             |     |     |     |     |     |     |     |     |      |
 | 5   | .hs                  |             |     |     |     |     |     |     |     |     |      |
-| 6   | .isa .hol            |             |     | RWA | TT  | Prf |     |     |     |     |      | LC
+| 6   | .isa .hol            |             |     | RWA | PLT | Prf |     |     |     |     |      | LC
 | 7   | .hs .purs .scl .java |             |     |     |     |     |     |     |     |     |      |
 | 8   | .scl                 |             |     |     |     |     |     |     |     |     |      |
 | 9   | .hs                  |             |     |     |     |     |     |     |     |     |      |
@@ -61,13 +61,13 @@ Doesn't make any value judgements, just categorisation. Judgement is reserved fo
 | 19  | .pls                 | 20(C)       |     | RWA |     |     | NL  |     |     |     |      |
 | 20  | .m                   | 19(C)       |     |     |     |     | NL  |     |     |     |      |
 | 21  | .stz                 |             |     |     |     |     | NL  |     |     |     |      |
-| 22  | .hs .rb              |             |     | RWA | TT  |     |     |     |     |     | Evn  | LC
+| 22  | .hs .rb              |             |     | RWA | PLT |     |     |     |     |     | Evn  | LC
 | 23  | .scl                 | 16(C)       | Bgn | RWA |     |     |     |     |     |     | Evn  |
 | 24  | .hs                  |             |     | RWA |     |     |     |     |     |     |      | LC
-| 25  | .hs                  | 26(A)       | Bgn | RWA | TT  |     |     |     |     |     |      |
+| 25  | .hs                  | 26(A)       | Bgn | RWA | PLT |     |     |     |     |     |      |
 | 26  | .purs .hs            | 25(A)       |     |     |     | Prf |     |     |     |     |      |
-| 27  | .hs                  | 29(A)       |     | RWA | TT  |     |     |     |     |     |      | LC
+| 27  | .hs                  | 29(A)       |     | RWA | PLT |     |     |     |     |     |      | LC
 | 28  | .sft                 |             | Bgn | RWA |     |     |     |     |     |     | Evn  |
-| 29  | Unknown              | 27(A)       | Bgn |     | TT  |     |     |     |     |     |      | LC
+| 29  | Unknown              | 27(A)       | Bgn |     | PLT |     |     |     |     |     |      | LC
 | 30  | .purs                |             | Bgn | RWA |     |     |     | Web |     |     |      | LC
 | 31  | .hs                  |             |     | RWA |     |     |     | Web |     |     |      | LC
