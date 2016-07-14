@@ -15,7 +15,7 @@ Hello {name},
   For now, if you have any questions, please contact us by email at composemel-admin@googlegroups.com or give Noon a call on 0413 461 843.
 
 --
-Noon
+Compose Melbourne Committee
 
 
 ## Reject
