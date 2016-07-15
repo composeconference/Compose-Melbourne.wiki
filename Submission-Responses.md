@@ -40,7 +40,7 @@ We selected a broad range of presentations on the first day, and picked what we 
 However, we would like to invite you to participate in Day 2 (30th of August) of the conference - the Unconference. The format of that day will be:
 
   - Write up your talk on a whiteboard,
-  - Self-organising into the provided rooms/areas,
+  - Self-organise into the provided rooms/areas,
   - Discuss/hack with interested people.
 
 We hope you come and present your talk on this day. (There will also be some workshops running for people to participate in through-out the day.)
