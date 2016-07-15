@@ -33,13 +33,14 @@ Subject: Status of submission for Compose :: Melbourne, 2016
 
 Hello {name},
 
-Thanks for your submission for Compose :: Melbourne, 2016; we have opted to not include it in Day 1 of the conference this year.
+Thanks for your submission for Compose :: Melbourne, 2016; we have opted to not include it in Day 1 of the conference this year. We opted to select a broad range of presentations on the first day, and had to make choices about what talks would appeal to a wide audience, and be diverse across languages and skill levels.
 
-However, we would still love to see you at the conference, and to that end we offer you a discounted ticket price accessible via the code: *CODE* (Enter this on the EventBrite page, directly after clicking "Tickets").
+However, we would like to invite you to participate in Day 2 (30th of August) of the conference - the Unconference. The format of that day will be to have a whiteboard where attendees write up the talks they are willing to give (or want to see) and self-organise in the rooms provided. It would be great to see your talk on that day! (There will also be some workshops running for people to participate in through-out the day.)
 
-Furthermore, we would like to invite you to participate in Day 2 of the conference (the Unconference). The format of that day will be to have a whiteboard where attendees write up the talks they are willing to give (or want to see) and self-organise in the rooms provided. We will also be running some workshops and having some checkpoints on the day to see how people are going.
+We'd love to see you at the conference, and we appreciate you taking the time to write up a submission. To that end we offer you a discounted ticket price accessible via the code: *CODE* (Enter this on the EventBrite page, directly after clicking "Tickets").
 
 In any case, thanks for your submission, and we hope to see you soon!
 
 --
 Compose Melbourne Committee
+http://www.composeconference.org
