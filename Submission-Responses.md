@@ -1,15 +1,18 @@
 ## Accept
 Subject: Status of submission for Compose :: Melbourne, 2016
 
-Hello {name},
+Hello [*NAME*],
 
 We're very pleased to inform you that you're talk for Compose :: Melbourne, 2016 has been accepted!
 
+We are excited to have you speak on Day 1 of the conference, Monday 29th of August.
+
 Can you please:
 
-  1. Confirm that you are willing and able to give a 25-minute talk (+5 mins for questions),
+  1. Confirm that you are willing and able to give a 20-minute talk (+5 mins for questions) on that day,
   2. Email us through a short bio (2-3 sentences) and a photo to use on the website,
-  3. Let us know a phone number we can reach you on.
+  3. Let us know a phone number we can reach you on,
+  4. Let us know if you are unavailable for part of the day.
 
 We'll be in touch over the next few weeks to discuss details. 
 
