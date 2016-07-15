@@ -39,7 +39,7 @@ However, we would like to invite you to participate in Day 2 (30th of August) of
 
 We'd love to see you at the conference, and we appreciate you taking the time to write up a submission. To that end we offer you a discounted ticket price accessible via the code: *CODE* (Enter this on the EventBrite page, directly after clicking "Tickets").
 
-In any case, thanks for your submission, and we hope to see you soon!
+Thanks for your submission, and if you have any questions please contact us by email at composemel-admin@googlegroups.com.
 
 --
 Compose Melbourne Committee
