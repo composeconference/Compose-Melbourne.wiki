@@ -33,7 +33,7 @@ Subject: Status of submission for Compose :: Melbourne, 2016
 
 Hello {name},
 
-Thanks for your submission for Compose :: Melbourne, 2016; we have opted to not include it in Day 1 of the conference this year. We opted to select a broad range of presentations on the first day, and had to make choices about what talks would appeal to a wide audience, and be diverse across languages and skill levels.
+Thanks for your submission for Compose :: Melbourne, 2016; we have decided to not include it in Day 1 of the conference this year. We selected a broad range of presentations on the first day, and had to make choices about what talks would appeal to a wide audience, and be diverse across languages and skill levels.
 
 However, we would like to invite you to participate in Day 2 (30th of August) of the conference - the Unconference. The format of that day will be to have a whiteboard where attendees write up the talks they are willing to give (or want to see) and self-organise in the rooms provided. It would be great to see your talk on that day! (There will also be some workshops running for people to participate in through-out the day.)
 
