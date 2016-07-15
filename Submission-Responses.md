@@ -31,7 +31,7 @@ Compose Melbourne Committee
 
 Subject: Status of submission for Compose :: Melbourne, 2016
 
-Hello {name},
+Hello [*NAME*],
 
 Thanks for your submission for Compose :: Melbourne, 2016; we have decided to not include it in Day 1 of the conference this year. 
 
