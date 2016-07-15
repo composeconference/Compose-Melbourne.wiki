@@ -35,7 +35,7 @@ Hello {name},
 
 Thanks for your submission for Compose :: Melbourne, 2016; we have decided to not include it in Day 1 of the conference this year. 
 
-We selected a broad range of presentations on the first day, and picked what we will is a balanced program that will appeal to all attendees across languages and skill levels.
+We selected a broad range of presentations on the first day, and picked a balanced program that will appeal to all attendees across languages and skill levels.
 
 However, we would like to invite you to participate in Day 2 (30th of August) of the conference - the Unconference. The format of that day will be:
 
