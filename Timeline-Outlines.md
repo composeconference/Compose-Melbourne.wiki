@@ -13,8 +13,11 @@
 * 2:30pm - Break
 * 3pm - Presentation 7
 * 3:30pm - Presentation 8
-* 4pm - Presentation 9
-* 4:30pm - Ending Comment
-* 4:45pm - Walk out
+* 4pm - Break
+* 4:15pm - Presentation 9
+* 4:45pm - Presentation 10
+* 5:15pm - Presentation 11
+* 5:45pm - Ending Comment
+* 6pm - Walk out
 
 # Day Two (30th August 2016)
