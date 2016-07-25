@@ -4,7 +4,7 @@ T - 5 Weeks!!!
 
 ## Agenda
 
-* Next Meeting
+* Next Meeting - Thursday
 * Haskell Workshop
 * Hotels
 * Les Back! - Update Les!
