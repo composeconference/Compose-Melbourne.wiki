@@ -10,7 +10,7 @@ T - 5 Weeks!!!
 * Les Back! - Update Les!
 * Promotion of Program
     - To get Attendees
-    - To get Sponsors
+    - To get Sponsors - Lyndon
 * Subsidy (Financial Assistance) Plan
 * Lock in Video - Andy
 * Workshops
