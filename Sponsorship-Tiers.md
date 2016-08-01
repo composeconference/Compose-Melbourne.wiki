@@ -1,10 +1,7 @@
-# Note: This is a DRAFT
+### Super Sponsor - $20,000
 
-Here are the initial ideas for sponsorship tiers, sponsorship benefits, and related notes.
+*Rewards*:
 
-# Tiers
-
-* $20,000 - Super Sponsor
  - 8 tickets
  - Acknowledgement at the opening of the first day
  - Advertise upcoming workshop or event during conference
@@ -14,44 +11,65 @@ Here are the initial ideas for sponsorship tiers, sponsorship benefits, and rela
  - Logo on slide at start of sessions, central position on website, and conference materials
  - Provide stickers/swag for attendee bags
 
-* $10,000 - Tier 1 Sponsor
+
+### Tier 1 Sponsor - $10,000
+
+*Rewards*:
+
  - 6 tickets
  - Branding at the start of recorded videos
  - Banner in the communal area
  - Logo on slide at start of sessions, central position on website, and conference materials
  - Provide stickers/swag for attendee bags
 
-* $5,000 - Tier 2 Sponsor
+
+### Tier 2 Sponsor - $5,000
+
+*Rewards*:
+
  - 4 tickets
  - Banner in the communal area
  - Logo on website, and conference materials
  - Provide stickers/swag for attendee bags
 
-* $2,000 - Tier 3 Sponsor
+
+### Tier 3 Sponsor - $2,000
+
+*Rewards*:
+
  - 3 tickets
  - Logo on website, and conference materials
  - Provide stickers/swag for attendee bags
 
-* $1,000 - Tier 4 Sponsor
+
+### Tier 4 Sponsor - $1,000
+
  - 2 tickets
  - Logo on website
 
+---
 
-Wildcard-Sponsors to purchase (or provide) a capability:
+## Themed Sponsorship Options
 
-* Catering
-* AV Recording and Editing
-* Venue
- - 5 minute speaking slot to promote something??
-* Diversity Tier (pays for Childcare, free tickets for peeps, etc). $15k
+### Diversity sponsor - $15,000
 
-# Benefits Information
+ - Provides 20 free tickets to diverse members of the community on a scholarship basis
+ - Pays for day-care services
+ - Receives a special thank you at the conference opening
 
-* On-Site Banner Promotion (Must provide own banner)
-* On-Slide Promotion
-* On-Lanyard Promotion
-* On-Website Promotion
-* Tickets
-* Committee Dinner?
-* Speaker's Dinner?
-* Ongoing Advertising at Meetups, etc.
+
+---
+
+## Benefits Information
+
+ - Banners must be provided by the Sponsor.
+ - Logos must be provided by the Sponsor.
+ - Logos will be on: printed material, formal slides, and the website `composeconference.org`, as specified by the tier structure.
+ - All sponsors will be thanked at the end of the formal component of both days.
+ - All logos will be accompanied on the website by a brief description of the services offered.
+ - All sponsorship amounts are listed in AUD.
+
+
+## Contact
+
+  - Compose Melbourne Committee: [composemel-admin@googlegroups.com](mailto:composemel-admin@googlegroups.com)
