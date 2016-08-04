@@ -21,7 +21,7 @@ http://www.composeconference.org/2016-melbourne/unconference/
 
 ## Financial Assistance
 
-If you need help attending Compose :: Melbourne, then contact us as we have put in place a financial-assistance plan:
+If you need help attending Compose :: Melbourne, then contact us. We have put in place a financial-assistance plan:
 
 http://www.composeconference.org/2016-melbourne/assistance/
 
