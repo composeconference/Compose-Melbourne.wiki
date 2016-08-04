@@ -28,7 +28,7 @@ http://www.composeconference.org/2016-melbourne/assistance/
 
 ## Volunteering
 
-As Compose :: Melbourne will be running in just a few short weeks, we're currently looking for volunteers to help assist helping with the workshops on day-two. If you feel like lending a hand, then don't hesitate to get in touch!
+As Compose :: Melbourne will be running in just a few short weeks, we're currently looking for volunteers to help assist with running the workshops on day-two. If you feel like lending a hand, then don't hesitate to get in touch!
 
 
 ## Sponsorship
