@@ -40,7 +40,7 @@ https://github.com/composeconference/Compose-Melbourne/wiki/Sponsorship-Tiers
 
 ## Getting in Touch
 
-If you wish to get in touch with the organisers of Compose :: Melbourne, then email the committee at <composemel-admin@googlegroups.com>.
+To get in touch with the organisers of Compose :: Melbourne, then email the committee at <composemel-admin@googlegroups.com>.
 
 For more information, see the home-page of Compose Conference:
 
