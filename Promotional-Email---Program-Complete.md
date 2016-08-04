@@ -9,6 +9,9 @@ In case you haven't heard, Compose :: Melbourne (the new sister-conference of Co
 
 http://www.composeconference.org/2016-melbourne/day-one-program/
 
+Compose is a conference for functional programmers, focused on technologies such as Haskell, Scala, Clojure, OCaml, F#, SML and others. Compose :: Melbourne will run on the 29th and 30th of August (this month!)
+
+
 We're excited to have a wide range of talks on a diverse selection of topics including an opening keynote by Manuel M.T. Chakravarty (the author of Haskell for Mac). There will be a single track of 10 speakers from Melbourne, Australia, and around the world!
 
 
