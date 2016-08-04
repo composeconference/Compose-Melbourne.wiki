@@ -33,7 +33,7 @@ As Compose :: Melbourne will be running in just a few short weeks, we're current
 
 ## Sponsorship
 
-If you, or your organisation wishes to lend assistance to Compose :: Melbourne, we are accepting sponsorship. If you want to learn more then you can view our sponsorship-prospectus:
+If you, or your organisation wishes to lend assistance to Compose :: Melbourne, we are accepting sponsorship. If you want to learn more, then please view our sponsorship-prospectus:
 
 https://github.com/composeconference/Compose-Melbourne/wiki/Sponsorship-Tiers
 
