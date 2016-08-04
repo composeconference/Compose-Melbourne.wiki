@@ -14,7 +14,7 @@ We're excited to have a wide range of talks on a diverse selection of topics inc
 
 ## Unconference and Workshops
 
-The second day of the conference will take the form of an unconference, the day will also feature a collection of organised, as well as spontaneous workshops including introductions to Haskell and Purescript:
+The second day of the conference will take the form of an unconference. The day will also feature a collection of organised, as well as spontaneous workshops including introductions to Haskell and Purescript:
 
 http://www.composeconference.org/2016-melbourne/unconference/
 
