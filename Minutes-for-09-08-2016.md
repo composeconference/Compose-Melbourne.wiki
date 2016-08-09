@@ -7,17 +7,16 @@
 * Promote Unconference Events
 * 'Attending' Page
 * Sean's android game programming workshop
-
-        [CM] Dave Questions
-	Swag
-		Swag Bags
-		Swag things
-		Tshirts
-	Banners
-	Day-Care
-	Sponsor check-list
-	Lanyards
-	Name Badges
+* Dave Questions
+    - Swag
+        - Swag Bags
+        - Swag things
+        - Tshirts
+    - Banners
+    - Day-Care
+    - Sponsor check-list
+    - Lanyards
+    - Name Badges
 
 * Availability of AB and CC for day 1/2
 * Review Budget
