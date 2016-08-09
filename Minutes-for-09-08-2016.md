@@ -17,7 +17,7 @@
     - Sponsor check-list
     - Lanyards
     - Name Badges
-
+    - Promote for Diversity
 * Availability of AB and CC for day 1/2
 * Review Budget
 * Pick a talk for wildcard (previously Fraxl)
