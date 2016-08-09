@@ -38,6 +38,8 @@
 * Volunteers
 * Budget
 * Javier Doing Awesome Work (JDAW)!
+* YesLogic is sponsoring Tier-3
+* Only ~3 weeks to go!
 
 ## Actions
 
