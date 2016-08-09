@@ -21,3 +21,4 @@
 
 * Availability of AB and CC for day 1/2
 * Review Budget
+* Pick a talk for wildcard (previously Fraxl)
