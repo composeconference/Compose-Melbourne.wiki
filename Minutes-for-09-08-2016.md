@@ -8,7 +8,7 @@
 * 'Attending' Page
 * Sean's android game programming workshop
 
-    [CM] Dave Questions
+        [CM] Dave Questions
 	Swag
 		Swag Bags
 		Swag things
