@@ -4,4 +4,6 @@
 ## Agenda
 
 * Clear up the Unconference Page
+* Promote Unconference Events
+* 'Attending' Page
 * Sean's android game programming workshop
