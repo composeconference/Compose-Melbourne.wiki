@@ -7,7 +7,7 @@
 | 30th June 2016, 13:29pm | Lyndon Paying Logiprint for more Stickers | [Logiprint Receipt 2](https://raw.githubusercontent.com/wiki/composeconference/Compose-Melbourne/images/logiprint_IMG_20160630_132716.jpg) | $190 | | |
 | 29th July 2016, 12:00pm | SEEK Sponsorship | | | $2000 | SEEK |
 | 12th August 2016, 13:15pm | Lyndon Paying BePromotive for Bags | [BePromotive Bags Invoice](https://raw.githubusercontent.com/wiki/composeconference/Compose-Melbourne/images/bepromotive_bags_invoice_12_08_2016.png) | $1354.31 | | |
-| 12th August 2016, 13:37pm | Tickets | | $12000 | | |
+| 12th August 2016, 13:37pm | Tickets | | | $12000 | |
 
 ## Projected Costs
 
