@@ -11,3 +11,4 @@ Members
 - Sarah Oakes
 - [Les Kitchen](https://github.com/LJKitchen)
 - [Lyndon Maydwell](https://github.com/sordina)
+- Gala Camacho Ferrari
