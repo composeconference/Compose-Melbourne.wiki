@@ -5,6 +5,7 @@
 | 19th May 2016 | Jono Settling Bar-Tab | [Loop Bar, Bar Tab](https://raw.githubusercontent.com/wiki/composeconference/Compose-Melbourne/ images/loop-bar-compose-conference_cfp_launch-2016-05-19.png) | $398 | $398 | Silverpond |
 | 7th June 2016, 14:56pm | Lyndon Paying Logiprint for Stickers | [Logiprint Receipt](https://raw.githubusercontent.com/wiki/composeconference/Compose-Melbourne/images/logiprint_IMG_20160607_140617.jpg) | $135 | | |
 | 30th June 2016, 13:29pm | Lyndon Paying Logiprint for more Stickers | [Logiprint Receipt 2](https://raw.githubusercontent.com/wiki/composeconference/Compose-Melbourne/images/logiprint_IMG_20160630_132716.jpg) | $190 | | |
+| 29th July 2016, 12:00pm | SEEK Sponsorship | | | $2000 | SEEK |
 | 12th August 2016, 13:15pm | Lyndon Paying BePromotive for Bags | [BePromotive Bags Invoice](https://raw.githubusercontent.com/wiki/composeconference/Compose-Melbourne/images/bepromotive_bags_invoice_12_08_2016.png) | $1354.31 | | |
 
 ## Projected Costs
