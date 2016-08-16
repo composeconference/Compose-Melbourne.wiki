@@ -6,6 +6,8 @@ Two weeks to go!!!
 
 * Next Meeting
 * Bags Ordered
+* Catering!
+* Party!
 * Chasing Swag
     - Silverpond
     - SEEK
