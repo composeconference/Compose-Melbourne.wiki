@@ -9,6 +9,10 @@
 | 12th August 2016, 13:15pm | Lyndon Paying BePromotive for Bags | BePromotive [Invoice](https://raw.githubusercontent.com/wiki/composeconference/Compose-Melbourne/images/bepromotive_bags_invoice_12_08_2016.png) [Receipt](https://raw.githubusercontent.com/wiki/composeconference/Compose-Melbourne/images/bepromotive_eway_receipt_12_08_2016.png) | $1354.31 | | |
 | 12th August 2016, 13:37pm | Tickets | | | $12979 | |
 
+| 12th August 2016, 13:15pm | Lyndon Paying for More Stickers | [TheStickerPrinting](https://raw.githubusercontent.com/wiki/composeconference/Compose-Melbourne/images/TheStickerPrinting_Transfer_Receipt_2016-08-16.png) | $219  | | |
+
+
+
 ## Projected Costs
 
 * Banners - $500
