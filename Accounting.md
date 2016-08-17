@@ -19,6 +19,7 @@
 * Videography - $5000
 * Manuel's Flights/Accommodation - $600
 * Diversity - (< $2000)
+* Keychains - $1000
 
 ## Projected Income
 
