@@ -18,6 +18,7 @@
 * Catering - $5000
 * Videography - $5000
 * Manuel's Flights/Accommodation - $600
+* Diversity - $2000
 
 ## Projected Income
 
