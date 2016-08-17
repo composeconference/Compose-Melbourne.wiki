@@ -24,4 +24,3 @@
 
 * YesLogic Sponsorship - $2000
 * REA Sponsorship - $5000
-* SEEK Sponsorship - $2000
