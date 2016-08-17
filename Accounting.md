@@ -17,6 +17,7 @@
 * Badges - $200
 * Catering - $5000
 * Videography - $5000
+* Manuel's Flights/Accommodation - $600
 
 ## Projected Income
 
