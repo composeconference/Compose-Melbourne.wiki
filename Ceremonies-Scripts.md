@@ -1,18 +1,51 @@
 ## Day One Opening Speech
 
-* come to the unconference
+* Welcome!
+* Why another FP conference?
+* About New York Compose, thanks Doug, Gershom, Kat, Rick & Ryan
+* Thank sponsors
+** Our friends and partners at YOW -- special mention. thanks Dave Thomas
+** RMIT - venue sponsor
+** REA - major sponsor (Maybe dont mention tiers - confusing, since no tier 1)
+** Seek
+** YesLogic
+** SilverPond
+* Day 1 itinerary (Very quick mention of talks, names, photos, times)
+** KEYNOTE Assoc. Prof. Manuel MT Chakravarty 
+** break - (catering info)
+** Sharon Holliday
+** Paul Bone
+** Alistair Roche
+** LUNCH - (catering info - veg? GF?) 
+** Finlay Thompson
+** Lee Naish
+** Ben Hutchison
+** break
+** George Wilson
+** Kris Jenkins
+** break
+** Brian McKenna
+** Sean Seefried
+** ??Magdalena??
+** Post conf drinks 
+* Come to the unconference 
+** What is an unconference?
+** Free!
+** Bring your friends!
+** Interesting workshops + ad hoc stuff
+* Diversity/CoC, be nice, everyone is welcome
 * bathrooms
 * emergency exits and processes
-* information about drinks in the evening
-* catering information
-* sponsors
+* And now for Manuel...
+* Swap with another committee member who introduces Manuel
 
 
 ## Day One Closing Speech
 
-* Come to the unconference
+* Come to the unconference (More detailed than the morning mention)
 * location of the next day
 * process for the next day
 * sponsors
+* Where to go for post-conf refreshments
 
 
