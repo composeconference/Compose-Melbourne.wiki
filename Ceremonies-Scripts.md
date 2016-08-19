@@ -4,37 +4,37 @@
 * Why another FP conference?
 * About New York Compose, thanks Doug, Gershom, Kat, Rick & Ryan
 * Melbourne Committee - names, photos
-** Say hi if you see us around, grab us if you need anything
+  * Say hi if you see us around, grab us if you need anything
 * Thank sponsors
-** Our friends and partners at YOW -- special mention. thanks Dave Thomas
-** RMIT - venue sponsor
-** REA - major sponsor (Maybe dont mention tiers - confusing, since no tier 1)
-** Seek
-** YesLogic
-** SilverPond
+  * Our friends and partners at YOW -- special mention. thanks Dave Thomas
+  * RMIT - venue sponsor
+  * REA - major sponsor (Maybe dont mention tiers - confusing, since no tier 1)
+  * Seek
+  * YesLogic
+  * SilverPond
 * Day 1 itinerary (Very quick mention of talks, names, photos, times)
-** KEYNOTE Assoc. Prof. Manuel MT Chakravarty 
-** break - (catering info)
-** Sharon Holliday
-** Paul Bone
-** Alistair Roche
-** LUNCH - (catering info - veg? GF?) 
-** Finlay Thompson
-** Lee Naish
-** Ben Hutchison
-** break
-** George Wilson
-** Kris Jenkins
-** break
-** Brian McKenna
-** Sean Seefried
-** ??Magdalena??
-** Post conf drinks 
+  * KEYNOTE Assoc. Prof. Manuel MT Chakravarty 
+  * break - (catering info)
+  * Sharon Holliday
+  * Paul Bone
+  * Alistair Roche
+  * LUNCH - (catering info - veg? GF?) 
+  * Finlay Thompson
+  * Lee Naish
+  * Ben Hutchison
+  * break
+  * George Wilson
+  * Kris Jenkins
+  * break
+  * Brian McKenna
+  * Sean Seefried
+  * ??Magdalena??
+  * Post conf drinks 
 * Come to the unconference 
-** What is an unconference?
-** Free!
-** Bring your friends!
-** Interesting workshops + ad hoc stuff
+  * What is an unconference?
+  * Free!
+  * Bring your friends!
+  * Interesting workshops + ad hoc stuff
 * Diversity/CoC, be nice, everyone is welcome
 * bathrooms
 * emergency exits and processes
