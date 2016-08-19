@@ -3,6 +3,8 @@
 * Welcome!
 * Why another FP conference?
 * About New York Compose, thanks Doug, Gershom, Kat, Rick & Ryan
+* Melbourne Committee - names, photos
+** Say hi if you see us around, grab us if you need anything
 * Thank sponsors
 ** Our friends and partners at YOW -- special mention. thanks Dave Thomas
 ** RMIT - venue sponsor
