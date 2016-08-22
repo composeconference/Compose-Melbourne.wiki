@@ -21,6 +21,7 @@
 * Videography - $5000
 * Manuel's Flights/Accommodation - $600
 * Diversity - (< $2000)
+* Speakers Gifts - $1500
 
 ## Projected Income
 
