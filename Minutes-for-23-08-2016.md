@@ -15,7 +15,9 @@
 * Desks / Tables
 * Free Codes / Amelia
 * Transport of Materials
+* Weather Forecast
 
 ## Actions
 
 * Stamps for everyone
+* Andy / Les to do a materials transport run on Monday
