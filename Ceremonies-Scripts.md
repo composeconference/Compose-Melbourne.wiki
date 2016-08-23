@@ -3,6 +3,7 @@
 * Welcome!
 * Why another FP conference?
 * About New York Compose, thanks Doug, Gershom, Kat, Rick & Ryan
+* Please use hashtag #composemelb
 * Melbourne Committee - names, photos
   * Say hi if you see us around, grab us if you need anything
 * Thank sponsors
