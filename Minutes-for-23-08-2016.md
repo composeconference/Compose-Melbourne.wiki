@@ -19,6 +19,7 @@
 * Name Tags
 * Workshop
 * Party Committee
+* JH / Sarah form -> Takeshi on Thursday
 
 ## Actions
 
