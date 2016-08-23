@@ -2,6 +2,14 @@
 
 * Welcome!
 * Traditional land owners - http://www.dpc.vic.gov.au/index.php/aboriginal-affairs/protocols-for-recognising-traditional-owners
+
+"Our conference is being held on the traditional lands of the Wurundjeri people and I wish to acknowledge them as Traditional Owners.
+
+I would also like to pay my respects to their Elders, past and present, and the Elders from other communities who may be here today."
+
+
+
+
 * Why another FP conference?
 * About New York Compose, thanks Doug, Gershom, Kat, Rick & Ryan
 * Please use hashtag #composemelb
