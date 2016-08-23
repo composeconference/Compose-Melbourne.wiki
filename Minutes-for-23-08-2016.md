@@ -16,6 +16,7 @@
 * Free Codes / Amelia
 * Transport of Materials
 * Weather Forecast
+* Sell Tickets on the Day
 * Name Tags
 * Workshop
 * Party Committee
@@ -24,10 +25,16 @@
 ## Actions
 
 * Stamps for everyone
-* Andy / Les to do a materials transport run on Monday
+* Andy / Les to do a materials transport run on Monday (inc tables)
+* Take gear to venue from SP - Andy and Les
+* Pack swag bags before Saturday - All
+* Free tickets for WS volunteers - Noon
+* Name tag programming - Lyndon
 * Speaking Notes from Ken
+* WiFi subcommittee - AK & (SC?)
+* Lunch and Party - Gala
 * Jono setting up WiFi dongles
-* House Keeping Email
+* House Keeping Email on Friday to all attendees
 
 ## Jokes
 
