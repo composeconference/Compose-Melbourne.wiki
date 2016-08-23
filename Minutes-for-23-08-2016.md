@@ -25,6 +25,7 @@
 * Stamps for everyone
 * Andy / Les to do a materials transport run on Monday
 * Speaking Notes from Ken
+* Jono setting up WiFi dongles
 
 ## Jokes
 
