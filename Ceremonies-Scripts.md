@@ -1,6 +1,7 @@
 ## Day One Opening Speech
 
 * Welcome!
+* Traditional land owners - http://www.dpc.vic.gov.au/index.php/aboriginal-affairs/protocols-for-recognising-traditional-owners
 * Why another FP conference?
 * About New York Compose, thanks Doug, Gershom, Kat, Rick & Ryan
 * Please use hashtag #composemelb
