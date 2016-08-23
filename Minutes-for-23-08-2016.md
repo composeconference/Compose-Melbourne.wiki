@@ -12,3 +12,9 @@
 * Wildcard Speakers
 * Fulfilment
 * Swag
+* Desks / Tables
+* Free Codes / Amelia 
+
+## Actions
+
+* Stamps for everyone
