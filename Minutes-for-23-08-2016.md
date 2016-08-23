@@ -21,3 +21,7 @@
 
 * Stamps for everyone
 * Andy / Les to do a materials transport run on Monday
+
+## Jokes
+
+* SWAG Buffet
