@@ -46,7 +46,8 @@
 
 * Come to the unconference (More detailed than the morning mention)
 * location of the next day
-* process for the next day
+* Process for the next day
+  * Dont forget to download/install prerequisites: eg VirtualBox, SBT, Stack
 * sponsors
 * Where to go for post-conf refreshments
 
