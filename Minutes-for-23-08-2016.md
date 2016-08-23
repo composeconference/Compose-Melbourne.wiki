@@ -4,9 +4,10 @@
 
 ## Agenda
 
-* Next Meeting
+* Next Meeting - Thursday
 * Finances
 * Catering
+* Video
 * Clean up
 * Wildcard Speakers
 * Fulfilment
