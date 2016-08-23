@@ -17,11 +17,14 @@
 * Transport of Materials
 * Weather Forecast
 * Name Tags
+* Workshop
+* Party Committee
 
 ## Actions
 
 * Stamps for everyone
 * Andy / Les to do a materials transport run on Monday
+* Speaking Notes from Ken
 
 ## Jokes
 
