@@ -23,7 +23,7 @@
 * Manuel's Flights/Accommodation - $600
 * Diversity - (< $2000)
 * Speakers Gifts - $1500
-* Haskmass Tree - $250
+* Haskmass Tree x 20 - $250 [Invoice](https://raw.githubusercontent.com/wiki/composeconference/Compose-Melbourne/images/.png)
 
 ## Projected Income
 
