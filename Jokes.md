@@ -5,3 +5,5 @@
   A: Erlang had taken all the actors.
 
 - Compose Yourself!
+- After you compose you can decompose
+- Swag Committee
