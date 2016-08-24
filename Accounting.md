@@ -13,6 +13,7 @@
 | 22nd August 2016, 13:00pm | Lyndon Paying for Banners | [Officeworks Quote](https://raw.githubusercontent.com/wiki/composeconference/Compose-Melbourne/images/Officeworks_banner_quote_20160822_135611.jpg) | $278  | | |
 | 22nd August 2016, 14:00pm | Anton Keychains | [Invoice](https://raw.githubusercontent.com/wiki/composeconference/Compose-Melbourne/images/Anton_laser_invoice.png) | $850  | | |
 | 22nd August 2016, 18:30pm | Lyndon Paying for Speaker's Presents | [Amazon Receipt](https://raw.githubusercontent.com/wiki/composeconference/Compose-Melbourne/images/Amazon_books_2016-08-22_6.23.10_PM.png) | $950  | | |
+| 24nd August 2016, 14:30pm | Lyndon Paying for Catering | [Receipt](https://raw.githubusercontent.com/wiki/composeconference/Compose-Melbourne/images/) | $4417  | | |
 
 
 ## Projected Costs
