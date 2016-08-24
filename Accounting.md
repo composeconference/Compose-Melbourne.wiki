@@ -18,6 +18,8 @@
 
 ## Projected Costs
 
+* Party (Day One Evening) - $2000
+* Speaker's Lunch (Day Two) - $1000
 * Badges - $200
 * Videography - $5000
 * Manuel's Flights/Accommodation - $600
