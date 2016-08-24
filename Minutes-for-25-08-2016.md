@@ -8,3 +8,4 @@ Four days to go!!!!!
 * Setting up name-badges
 * Printing ticket list for the day? Sunday?
 * Takeshi Site Visit
+* Sarah to give keys to noon
