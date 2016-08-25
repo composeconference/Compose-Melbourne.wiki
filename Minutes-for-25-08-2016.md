@@ -4,7 +4,7 @@ Four days to go!!!!!
 
 ## Agenda
 
-* Next meeting??
+* Next meeting - Friday 5pm
 * Setting up name-badges
 * Printing ticket list for the day? Sunday?
 * Takeshi Site Visit
