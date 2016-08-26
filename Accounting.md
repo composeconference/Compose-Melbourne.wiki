@@ -15,6 +15,7 @@
 | 22nd August 2016, 18:30pm | Lyndon Paying for Speaker's Presents | [Amazon Receipt](https://raw.githubusercontent.com/wiki/composeconference/Compose-Melbourne/images/Amazon_books_2016-08-22_6.23.10_PM.png) | $950  | | |
 | 24nd August 2016, 14:30pm | Lyndon Paying for Catering | [Bean Project Receipt](https://raw.githubusercontent.com/wiki/composeconference/Compose-Melbourne/images/The-Bean-Project-2016-08-24-2.17.06-PM.png) | $4417  | | |
 | 24th August 2016, 19:00pm | Lyndon Paying for Name Items | [Officeworks Receipt](https://raw.githubusercontent.com/wiki/composeconference/Compose-Melbourne/images/officeworks-name-items-2016-08-24-7.38.28-PM.png) | $46 | | |
+| 26th August 2016, 12:00pm | Lyndon Paying for More Stickers | [Print on Demand Receipt](https://raw.githubusercontent.com/wiki/composeconference/Compose-Melbourne/images/PrintOnDemand-stickers-2016-08-26-12.33.51-PM.png) | $98 | | |
 
 
 ## Projected Costs
