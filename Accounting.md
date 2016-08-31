@@ -17,7 +17,7 @@
 | 24th August 2016, 19:00pm | Lyndon Paying for Name Items | [Officeworks Receipt](https://raw.githubusercontent.com/wiki/composeconference/Compose-Melbourne/images/officeworks-name-items-2016-08-24-7.38.28-PM.png) | $46 | | |
 | 26th August 2016, 12:00pm | Lyndon Paying for More Stickers | [Print on Demand Receipt](https://raw.githubusercontent.com/wiki/composeconference/Compose-Melbourne/images/PrintOnDemand-stickers-2016-08-26-12.33.51-PM.png) | $98 | | |
 | 26th August 2016, 12:00pm | Lyndon Paying for Party | [Father's Office Receipt](https://raw.githubusercontent.com/wiki/composeconference/Compose-Melbourne/images/fathers_office_party_IMG_20160830_063201.png) | $940 | | |
-| 26th August 2016, 12:00pm | Lyndon Paying for Lunch | [1000 Pound Bend Receipt](https://raw.githubusercontent.com/wiki/composeconference/Compose-Melbourne/images/1000_pound_bend_lunch_IMG_20160830_195639.png) | $940 | | |
+| 26th August 2016, 12:00pm | Lyndon Paying for Lunch | [1000 Pound Bend Receipt](https://raw.githubusercontent.com/wiki/composeconference/Compose-Melbourne/images/1000_pound_bend_lunch_IMG_20160830_195639.png) | $220 | | |
 
 
 ## Projected Costs
