@@ -18,16 +18,14 @@
 | 26th August 2016, 12:00pm | Lyndon Paying for More Stickers | [Print on Demand Receipt](https://raw.githubusercontent.com/wiki/composeconference/Compose-Melbourne/images/PrintOnDemand-stickers-2016-08-26-12.33.51-PM.png) | $98 | | |
 | 26th August 2016, 12:00pm | Lyndon Paying for Party | [Father's Office Receipt](https://raw.githubusercontent.com/wiki/composeconference/Compose-Melbourne/images/fathers_office_party_IMG_20160830_063201.png) | $940 | | |
 | 26th August 2016, 12:00pm | Lyndon Paying for Lunch | [1000 Pound Bend Receipt](https://raw.githubusercontent.com/wiki/composeconference/Compose-Melbourne/images/1000_pound_bend_lunch_IMG_20160830_195639.png) | $220 | | |
+| 26th August 2016, 12:00pm | Lyndon Paying for Lunch | [1000 Pound Bend Receipt](https://raw.githubusercontent.com/wiki/composeconference/Compose-Melbourne/images/Manuel_expenses_2016-08-31-10.51.06-AM.png) | $600 | | |
 
 
 ## Projected Costs
 
-* Party (Day One Evening) - $2000
-* Speaker's Lunch (Day Two) - $1000
 * Photography - $1000
 * Videography - $5000
 * Manuel's Flights/Accommodation - $600
-* Diversity - (< $2000)
 * Speakers Gifts - $1500
 * Haskmass Tree x 20 - $250 [Invoice](https://raw.githubusercontent.com/wiki/composeconference/Compose-Melbourne/images/SH_Consulting_Haskmass-2016-08-24-2.43.31-PM.png)
 * Tshirt Sales - $30
