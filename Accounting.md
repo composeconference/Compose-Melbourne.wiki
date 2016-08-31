@@ -25,7 +25,7 @@
 
 * Photography - $1000
 * Videography - $5000
-* Wine Speakers Gifts - $1500
+* Wine Speakers Gifts - $130
 * Tram Prizes - $180
 * Haskmass Tree x 20 - $250 [Invoice](https://raw.githubusercontent.com/wiki/composeconference/Compose-Melbourne/images/SH_Consulting_Haskmass-2016-08-24-2.43.31-PM.png)
 * Tshirt Sales - $30
