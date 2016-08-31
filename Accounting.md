@@ -29,6 +29,7 @@
 * Tram Prizes - $180
 * Haskmass Tree x 20 - $250 [Invoice](https://raw.githubusercontent.com/wiki/composeconference/Compose-Melbourne/images/SH_Consulting_Haskmass-2016-08-24-2.43.31-PM.png)
 * Tshirt Sales - $30
+* 1 x Cash Ticket Sale - $180 (Held by Lyndon)
 
 ## Projected Income
 
