@@ -28,10 +28,17 @@
 * Wine Speakers Gifts - $130
 * Tram Prizes - $180
 * Haskmass Tree x 20 - $250 [Invoice](https://raw.githubusercontent.com/wiki/composeconference/Compose-Melbourne/images/SH_Consulting_Haskmass-2016-08-24-2.43.31-PM.png)
-* Tshirt Sales - $30
-* 1 x Cash Ticket Sale - $180 (Held by Lyndon)
+* Graphic Design - $1500
+* Whiteboard - $25
+* Tables - $80
+* Sarah Drinks Day one Lunch - $50
+* Lyndon Speakers Water - $5
+* James name cards - $20
+
 
 ## Projected Income
 
 * YesLogic Sponsorship - $2000
 * REA Sponsorship - $5000
+* Tshirt Sales - $30
+* 1 x Cash Ticket Sale - $180 (Held by Lyndon)
