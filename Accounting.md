@@ -41,7 +41,5 @@
 
 ## Projected Income
 
-* YesLogic Sponsorship - $2000
-* REA Sponsorship - $5000
 * Tshirt Sales - $30
 * 1 x Cash Ticket Sale - $180 (Held by Lyndon)
