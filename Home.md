@@ -1,5 +1,5 @@
 
-# Compose Melbourne Wiki Home
+# Compose Melbourne 2016 Wiki Home
 
 The Compose-Melbourne Wiki.
 
