@@ -1,3 +1,5 @@
+<!--
+
 ### Super Sponsor - $20,000
 
 *Rewards*:
@@ -11,14 +13,17 @@
  - Logo on slide at start of sessions, central position on website, and conference materials
  - Provide stickers/swag for attendee bags
 
+-->
 
 ### Tier 1 Sponsor - $10,000
 
 *Rewards*:
 
  - 6 tickets
+ - Acknowledgement at the opening of the first day
+ - Opportunity for recruiting promotion (< 5 minutes) slot
  - Branding at the start of recorded videos
- - Banner in the communal area
+ - Banners at the front of the stage and in communal areas
  - Logo on slide at start of sessions, central position on website, and conference materials
  - Provide stickers/swag for attendee bags
 
