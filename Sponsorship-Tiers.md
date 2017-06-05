@@ -24,7 +24,7 @@
  - Opportunity for recruiting promotion (< 5 minutes) slot
  - Branding at the start of recorded videos
  - Banners at the front of the stage and in communal areas
- - Logo on slide at start of sessions, central position on website, and conference materials
+ - Logo on slide at start of sessions, central position on website, banner, and conference materials
  - Provide stickers/swag for attendee bags
 
 
@@ -34,7 +34,7 @@
 
  - 4 tickets
  - Banner in the communal area
- - Logo on website, and conference materials
+ - Logo on website, banner, and conference materials
  - Provide stickers/swag for attendee bags
 
 
@@ -43,14 +43,16 @@
 *Rewards*:
 
  - 3 tickets
- - Logo on website, and conference materials
+ - Logo on website, banner, and conference materials
  - Provide stickers/swag for attendee bags
 
 
 ### Tier 4 Sponsor - $1,000
 
+*Rewards*
+
  - 2 tickets
- - Logo on website
+ - Logo on website, and banner
 
 ---
 
