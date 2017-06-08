@@ -1,4 +1,4 @@
-# Incorporation
+# Overview
 
 In a nutshell, we want to create a seperate legal entity to hold money
 enter into agreements and in the worst case, get sued instead of us.
