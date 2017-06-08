@@ -22,7 +22,7 @@ Cons:
 
 We can basically get the "model rules" for associations
 off the web then have a meeting with 21 days notice and
-submit a [form online, pay $35 and BAM!](https://www.consumer.vic.gov.au/clubs-and-not-for-profits/incorporated-associations/running-an-incorporated-association/annual-statement/lodging-an-annual-statement)
+submit a [form online, pay $35 and BAM!](https://www.consumer.vic.gov.au/clubs-and-not-for-profits/incorporated-associations/become-an-incorporated-association)
 
 We need to have an non-profit purpose in our official mission statement AND
 say that we will give all our money to another similar not-for-profit when
