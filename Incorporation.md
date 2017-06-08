@@ -86,7 +86,7 @@ Name: "Melbourne Functional Programming Association Inc."
 
 Further the cause of computer science and functional programming though
 fostering local communities, increasing awareness, providing educational opportunities
-and organising events, including conferences, meet ups and social gatherings.
+and organising events; including conferences, meet ups and social gatherings.
 
 #### Non-profit clause:
 
